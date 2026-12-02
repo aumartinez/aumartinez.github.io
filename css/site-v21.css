@@ -1835,3 +1835,16 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
 .flip { position: relative !important; aspect-ratio: 5 / 4 !important; min-height: 190px !important; }
 .flip-inner { position: absolute !important; inset: 0 !important; }
 .flip-face { position: absolute !important; inset: 0 !important; }
+
+
+/* ===== stale-build rescue (v38): blocks removed from the markup cannot render ===== */
+.block-title,
+.agent-diagram,
+.disclosure,
+#automation-flow,
+.hero-scene,
+.hero-art { display: none !important; }
+
+.service.is-open { grid-column: auto !important; }
+.services-grid, .about-cards, .case-grid { align-items: start !important; }
+.portrait, .profile-photo { height: auto !important; }

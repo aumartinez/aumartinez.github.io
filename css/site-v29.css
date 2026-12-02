@@ -1902,3 +1902,16 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
   flex: 0 0 auto;
 }
 .tool-chips img[src$="icon-hermes.png"] { border-radius: 5px; }
+
+
+/* ===== stale-build rescue (v38): blocks removed from the markup cannot render ===== */
+.block-title,
+.agent-diagram,
+.disclosure,
+#automation-flow,
+.hero-scene,
+.hero-art { display: none !important; }
+
+.service.is-open { grid-column: auto !important; }
+.services-grid, .about-cards, .case-grid { align-items: start !important; }
+.portrait, .profile-photo { height: auto !important; }
