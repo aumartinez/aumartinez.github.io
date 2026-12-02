@@ -684,6 +684,59 @@ section .wrapper {
   font-size: 14px;
 }
 
+/* Service cards: keep rows top-aligned when a card is expanded */
+.services-grid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+.services-grid > div {
+  -webkit-box-flex: 0;
+  -ms-flex: 0 0 33.3333%;
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+  float: none;
+}
+
+.services-grid > div.col-sm-offset-2 {
+  margin-left: 16.6667%;
+}
+
+@media (max-width: 767px) {
+  .services-grid > div,
+  .services-grid > div.col-sm-offset-2 {
+    -ms-flex: 0 0 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
+
+#services .logos-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+}
+
+#services .logos-list li {
+  width: 33.3333%;
+  float: none;
+}
+
+@media (max-width: 767px) {
+  #services .logos-list li {
+    width: 50%;
+  }
+}
+
 /* Projects */
 
 .carousel-inner .img-wrapper {
@@ -767,6 +820,37 @@ ul.clients-list li img {
 #contact.active {
   position: relative;
   z-index: 1;
+}
+
+.contact-cta {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.contact-cta h3 {
+  margin-top: 0;
+}
+
+.contact-cta p {
+  margin-bottom: 25px;
+}
+
+.contact-cta p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-cta a.btn-primary,
+.contact-cta .btn-primary {
+  background-color: #fff;
+  color: #317ea2;
+  font-weight: 600;
+}
+
+.contact-cta a.btn-primary:hover,
+.contact-cta .btn-primary:hover {
+  background-color: #fff;
+  color: #317ea2;
+  opacity: 0.85;
 }
 
 #contact-form {
