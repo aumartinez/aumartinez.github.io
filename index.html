@@ -21,7 +21,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site.css?v=6">
+  <link rel="stylesheet" href="css/site.css?v=11">
 
   <script type="application/ld+json">
   {
@@ -122,42 +122,36 @@
         </div>
 
         <div class="col-lg-6">
-          <!-- abstract hero visual: layout skeleton + structured output, no client branding -->
-          <div class="hero-visual" aria-hidden="true">
-            <div class="hero-window">
-              <div class="hero-chrome">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="hero-address"></span>
-              </div>
-              <div class="hero-body">
-                <div class="skel-nav">
-                  <span class="skel w-60"></span>
-                  <span class="skel w-40"></span>
-                  <span class="skel w-50"></span>
-                  <span class="skel w-35"></span>
-                </div>
-                <div class="skel-main">
-                  <span class="skel-lg w-70"></span>
-                  <span class="skel w-90"></span>
-                  <span class="skel w-80"></span>
-                  <div class="skel-cards">
-                    <span class="skel-card accent"></span>
-                    <span class="skel-card"></span>
-                    <span class="skel-card"></span>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="hero-scene">
+            <img class="hero-art" src="img/intro-bg.png" width="1200" height="900"
+                 alt="Responsive layouts shown on a laptop, desktop, tablet and phone">
 
-            <div class="hero-code">
-              <span class="code-label"><span class="shot-dot"></span> structured output</span>
-              <pre>{
-  "account": "…4471",
-  "period":  "2026-11",
-  "amount":  128.40,
-  "due":     "2026-11-28"
-}</pre>
-            </div>
+            <!-- data moving between the devices -->
+            <svg class="hero-streams" viewBox="0 0 600 450" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+              <defs>
+                <linearGradient id="hs1" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#46b3e6" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#46b3e6" stop-opacity=".95"/>
+                  <stop offset="100%" stop-color="#3fbf8f" stop-opacity=".85"/>
+                </linearGradient>
+                <path id="hsA" d="M120 250 C 210 214, 268 214, 330 250 S 420 292, 500 268"/>
+                <path id="hsB" d="M132 286 C 216 262, 262 300, 336 306 S 430 330, 486 300"/>
+              </defs>
+
+              <g fill="none" stroke-linecap="round">
+                <use href="#hsA" stroke="#2b5f7d" stroke-width="1.4" opacity=".55"/>
+                <use href="#hsB" stroke="#2b5f7d" stroke-width="1.4" opacity=".4"/>
+                <use href="#hsA" stroke="url(#hs1)" stroke-width="2" stroke-dasharray="46 190" class="hs-dash"/>
+                <use href="#hsB" stroke="url(#hs1)" stroke-width="1.6" stroke-dasharray="30 210" class="hs-dash hs-slow"/>
+              </g>
+
+              <circle r="3.6" fill="#bfeeff">
+                <animateMotion dur="3.8s" repeatCount="indefinite"><mpath href="#hsA"/></animateMotion>
+              </circle>
+              <circle r="2.8" fill="#9ff0cd">
+                <animateMotion dur="5.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#hsB"/></animateMotion>
+              </circle>
+            </svg>
           </div>
         </div>
       </div>
@@ -503,14 +497,15 @@
 
         <div class="service reveal">
           <button type="button" aria-expanded="false" aria-controls="svc-9">
-            SEO &amp; GEO <span class="sign" aria-hidden="true">+</span>
+            SEO, GEO &amp; agentic readiness <span class="sign" aria-hidden="true">+</span>
           </button>
           <div class="service-body" id="svc-9">
             <ul>
+              <li>Audit and fix a site until SEO reports run green: performance, accessibility, best practices, SEO</li>
+              <li>Agentic readiness: llms.txt, structured data and clean semantics agents can act on</li>
               <li>Technical SEO on WordPress-powered sites</li>
-              <li>Organic search growth for agencies and their clients</li>
               <li>GEO: getting your pages cited by AI answer engines</li>
-              <li>Structured data, entity cleanup &amp; internal linking</li>
+              <li>Organic search growth for agencies and their clients</li>
             </ul>
           </div>
         </div>
@@ -873,6 +868,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site.js?v=6"></script>
+<script src="js/site.js?v=11"></script>
 </body>
 </html>

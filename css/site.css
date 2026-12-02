@@ -1614,3 +1614,183 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
   .pipe, .edge-grid { grid-template-columns: 1fr; }
   .obs-chain { grid-template-columns: 1fr; row-gap: 1.1rem; }
 }
+
+/* ============================================================
+   Hero data-flow panel (animated)
+   ============================================================ */
+
+.dataflow {
+  position: relative;
+  background-color: #0b1015;
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 20px;
+  padding: 1.1rem 1.2rem 1.2rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.df-head {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding-bottom: .8rem;
+  margin-bottom: 1.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.df-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #3fbf8f;
+  box-shadow: 0 0 0 3px rgba(63, 191, 143, .2);
+  animation: df-pulse 2.4s ease-in-out infinite;
+}
+
+.df-title { color: #cfdae2; font-weight: 700; }
+
+.df-status {
+  margin-left: auto;
+  color: #7fd0a9;
+  font-weight: 600;
+  letter-spacing: .1em;
+}
+
+/* nodes */
+.df-nodes {
+  list-style: none;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: .5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.df-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: .3rem;
+  padding: .55rem .35rem;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .12);
+  animation: df-lit 5.5s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 1.1s);
+}
+
+.df-ico { color: #6fc9ea; display: flex; }
+.df-node b { font-size: .74rem; color: #eef4f8; line-height: 1.25; }
+.df-node em { font-style: normal; font-size: .64rem; color: rgba(255, 255, 255, .55); line-height: 1.3; }
+
+/* rail + travelling packets */
+.df-rail {
+  position: relative;
+  height: 2px;
+  background-color: rgba(255, 255, 255, .1);
+  margin: 0 .6rem 1.2rem;
+  border-radius: 2px;
+}
+
+.df-packet {
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #46b3e6;
+  box-shadow: 0 0 10px 2px rgba(70, 179, 230, .65);
+  animation: df-travel 3.3s linear infinite;
+  animation-delay: var(--d);
+}
+
+/* output line */
+.df-out {
+  display: flex;
+  align-items: baseline;
+  gap: .6rem;
+  flex-wrap: wrap;
+  background-color: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .1);
+  border-radius: 10px;
+  padding: .55rem .7rem;
+}
+
+.df-out-label {
+  font-size: .62rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, .5);
+}
+
+.df-out code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .7rem;
+  color: #cfe8f5;
+}
+
+@keyframes df-travel {
+  0%   { left: 0; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { left: calc(100% - 8px); opacity: 0; }
+}
+
+@keyframes df-lit {
+  0%, 100% { border-color: rgba(255, 255, 255, .12); background-color: rgba(255, 255, 255, .04); }
+  12%      { border-color: rgba(70, 179, 230, .75); background-color: rgba(70, 179, 230, .16); }
+  30%      { border-color: rgba(255, 255, 255, .12); background-color: rgba(255, 255, 255, .04); }
+}
+
+@keyframes df-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .35; }
+}
+
+@media (max-width: 575.98px) {
+  .df-nodes { grid-template-columns: repeat(2, 1fr); }
+  .df-node:last-child { grid-column: span 2; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .df-packet { display: none; }
+  .df-node, .df-dot { animation: none; }
+}
+
+/* hero: illustration with data moving between devices */
+.hero-scene {
+  position: relative;
+}
+
+.hero-streams {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hs-dash {
+  animation: hs-travel 3.4s linear infinite;
+}
+
+.hs-slow {
+  animation-duration: 4.8s;
+  animation-delay: .9s;
+}
+
+@keyframes hs-travel {
+  from { stroke-dashoffset: 240; }
+  to   { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hs-dash { animation: none; stroke-dasharray: 60 180; }
+}
