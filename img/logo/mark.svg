@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- blade: straight, sharp tip, subtle taper -->
+  <path d="M32 2 L36.8 13 L36.8 36.5 H27.2 V13 Z" fill="currentColor"/>
+  <!-- guard -->
+  <path d="M17 36.5 H47 A2.4 2.4 0 0 1 47 41.3 H17 A2.4 2.4 0 0 1 17 36.5 Z" fill="currentColor"/>
+  <!-- grip -->
+  <path d="M29.4 41.3 H34.6 V51 H29.4 Z" fill="currentColor"/>
+  <!-- pommel diamond -->
+  <path d="M32 51 L36.2 55.4 L32 59.8 L27.8 55.4 Z" fill="currentColor"/>
+  <!-- symmetric sparks -->
+  <path d="M11 15 L12.8 19.7 L17.5 21.5 L12.8 23.3 L11 28 L9.2 23.3 L4.5 21.5 L9.2 19.7 Z" fill="currentColor" opacity=".55"/>
+  <path d="M53 15 L54.8 19.7 L59.5 21.5 L54.8 23.3 L53 28 L51.2 23.3 L46.5 21.5 L51.2 19.7 Z" fill="currentColor" opacity=".55"/>
+</svg>
