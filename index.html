@@ -655,7 +655,7 @@
           <h3>What I built</h3>
           <ul>
             <li>A Playwright runner per vendor account that signs in, downloads the latest bill and records every stage.</li>
-            <li>A self-hosted Tesseract OCR instance on an AWS Lightsail box, replacing a per-page outsourced OCR service.</li>
+            <li>A self-hosted Tesseract OCR instance on an AWS Lightsail box at $7/month, replacing a per-page outsourced OCR service.</li>
             <li>OCR output piped into an LLM that returns a fixed JSON schema — account, period, amount, due date, bill type — so nothing downstream parses a PDF.</li>
             <li>Ingestion into the billing platform's API, with run states and a stage trail for every bill.</li>
           </ul>
@@ -665,7 +665,7 @@
           <h3>What it changed</h3>
           <ul>
             <li>Bills land with nobody downloading or retyping them.</li>
-            <li>OCR cost became a small fixed server bill instead of per-page fees — thousands of dollars saved against the outsourced service.</li>
+            <li>The outsourced OCR service carried a $4,000 annual budget. The replacement runs on a $7/month Lightsail instance — under 2% of that, with no per-page fees.</li>
             <li>Failures point at the stage that broke, so retries and fixes are targeted instead of blind.</li>
             <li>The same shape works for any company whose documents arrive by email or through a portal.</li>
           </ul>
