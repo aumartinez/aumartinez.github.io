@@ -90,24 +90,6 @@
     });
   }
 
-  /* ---------------- flip cards ---------------- */
-
-  function initFlipCards() {
-    document.querySelectorAll(".flip").forEach(function (card) {
-      function toggle() {
-        var open = card.classList.toggle("is-open");
-        card.setAttribute("aria-pressed", open ? "true" : "false");
-      }
-      card.addEventListener("click", toggle);
-      card.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          toggle();
-        }
-      });
-    });
-  }
-
   /* ---------------- hero typewriter ---------------- */
 
   function initRotator() {
@@ -203,7 +185,6 @@
     initTheme();
     initDisclosures();
     initServices();
-    initFlipCards();
     initRotator();
     initScrollSpy();
     initReveal();

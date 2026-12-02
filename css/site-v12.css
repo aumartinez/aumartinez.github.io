@@ -456,10 +456,8 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 .portrait {
   width: 100%;
-  height: auto;
   max-width: 340px;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  height: auto !important;
   border-radius: 20px;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -477,95 +475,37 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
   .about-cards { grid-template-columns: 1fr; }
 }
 
-.flip {
-  display: block;
-  width: 100%;
-  position: relative;
-  perspective: 1200px;
-  text-align: left;
-  min-height: 210px;
-  cursor: pointer;
-  border-radius: 16px;
-}
-
-.flip:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
-  outline-offset: 3px;
-}
-
-.flip-inner {
-  display: block;
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 210px;
-  transition: transform .5s ease;
-  transform-style: preserve-3d;
-}
-
-.flip.is-open .flip-inner { transform: rotateY(180deg); }
-
-.flip-face {
-  display: flex;
-  position: absolute;
-  inset: 0;
-  border-radius: 16px;
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-
-.flip-front {
-  background-color: var(--invert-bg);
-  color: var(--invert-fg);
-  align-items: flex-start;
-  gap: .6rem;
-}
-
-.flip-front i {
-  font-size: 1.4rem;
-  color: var(--accent);
-}
-
-.flip-front h3 {
-  color: var(--invert-fg);
-  margin: 0;
-  font-size: 1.1rem;
-}
-
-.flip-back {
+.about-card {
   background-color: var(--surface);
   border: 1px solid var(--line);
-  transform: rotateY(180deg);
-  justify-content: flex-start;
+  border-radius: 16px;
+  padding: 1.35rem 1.3rem;
+  box-shadow: var(--shadow-sm);
 }
 
-.flip-back h3 {
-  margin: 0 0 .6rem;
+.about-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background-color: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--brand);
+  margin-bottom: .8rem;
+  font-size: .95rem;
+}
+
+.about-card h3 {
   font-size: 1rem;
-  color: var(--ink);
+  margin: 0 0 .45rem;
 }
 
-.flip-back p {
+.about-card p {
   margin: 0;
-  font-size: .92rem;
+  font-size: .88rem;
   color: var(--text);
 }
-
-.flip-back { color: var(--text); }
-
-.flip-note {
-  font-size: .74rem;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: #b8c4cd;
-  margin-top: auto;
-}
-
-/* front face keeps the inverted treatment in both themes */
 
 /* ---------- disclosure ---------- */
 
