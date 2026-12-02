@@ -22,6 +22,28 @@
 
   <script>document.documentElement.classList.add("js");</script>
 
+  <script>
+    /* self-heal stale HTML: compare this document's build with version.txt */
+    (function () {
+      if (!window.fetch) return;
+      var here = document.documentElement.getAttribute("data-build");
+      fetch("version.txt?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.text(); })
+        .then(function (v) {
+          var want = (v || "").trim();
+          if (!want || want === here) return;
+          var key = "build-reload-" + want;
+          try {
+            if (sessionStorage.getItem(key)) return;
+            sessionStorage.setItem(key, "1");
+          } catch (e) {}
+          var url = location.pathname + (location.search ? location.search + "&" : "?") + "b=" + want;
+          location.replace(url);
+        })
+        .catch(function () {});
+    })();
+  </script>
+
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
   <link rel="stylesheet" href="css/site-v14.css">
