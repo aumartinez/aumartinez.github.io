@@ -1593,35 +1593,3 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
   .pipe, .edge-grid { grid-template-columns: 1fr; }
   .obs-chain { grid-template-columns: 1fr; row-gap: 1.1rem; }
 }
-
-/* figures strip */
-.figures {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
-  align-items: end;
-  margin-bottom: 1.1rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.figures div strong {
-  display: block;
-  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
-  letter-spacing: -.02em;
-  color: var(--ink);
-  line-height: 1.1;
-}
-
-.figures div span { font-size: .78rem; color: var(--muted); }
-
-.figures-note {
-  grid-column: 1 / -1;
-  margin: .2rem 0 0;
-  font-size: .72rem;
-  color: var(--muted);
-}
-
-@media (max-width: 767.98px) {
-  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
