@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v15">
+<html lang="en" data-bs-theme="light" data-build="v16">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +46,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site-v15.css">
+  <link rel="stylesheet" href="css/site-v16.css">
 
   <script type="application/ld+json">
   {
@@ -782,13 +782,11 @@
             </ol>
           </div>
           <div class="col-lg-5">
-            <h4 class="mb-3">When a run does not follow the happy path</h4>
-            <ul class="flow-states">
-              <li><span class="chip chip-amber">needs_reauthentication</span><span>The portal rejected the login. The run stops and the account is flagged for a human to refresh credentials.</span></li>
-              <li><span class="chip chip-slate">no_bill_available</span><span>Nothing new on the portal this cycle. The run closes without touching the account balance.</span></li>
-              <li><span class="chip chip-sky">needs_review</span><span>Extraction finished but the result needs a human check before it is billed.</span></li>
-              <li><span class="chip chip-red">failed</span><span>The stage trail is kept (login, navigate, download) so the failure can be diagnosed and the run retried.</span></li>
-            </ul>
+            <div class="flow-note">
+              <h4>When a step fails</h4>
+              <p>The run stops instead of guessing. The account is flagged for a human, nothing is retried
+                 blindly, and the stage trail says which step broke — login, navigation or download.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -870,6 +868,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site-v15.js"></script>
+<script src="js/site-v16.js"></script>
 </body>
 </html>

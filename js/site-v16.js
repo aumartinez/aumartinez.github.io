@@ -1,0 +1,198 @@
+/* AM\CodeCraft — behaviour
+   Theme switching, disclosures, service accordions, flip cards,
+   hero rotator, scroll spy and reveal-on-scroll. No dependencies. */
+
+(function () {
+  "use strict";
+
+  var root = document.documentElement;
+  var STORE_KEY = "amcc-theme";
+
+  /* ---------------- theme ---------------- */
+
+  function systemPrefersDark() {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  function applyTheme(theme, persist) {
+    /* Chrome keeps stale computed colours on elements that transition a
+       property fed by a custom property. Kill transitions for one frame so
+       the new token values are painted immediately. */
+    root.classList.add("theme-switching");
+    root.setAttribute("data-bs-theme", theme);
+    root.style.colorScheme = theme;
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      var dark = theme === "dark";
+      btn.setAttribute("aria-pressed", dark ? "true" : "false");
+      btn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+    }
+    if (persist) {
+      try { localStorage.setItem(STORE_KEY, theme); } catch (e) {}
+    }
+    // force a style recalculation, then restore transitions
+    void document.body.offsetHeight;
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () {
+        root.classList.remove("theme-switching");
+      });
+    });
+  }
+
+  function initTheme() {
+    var stored = null;
+    try { stored = localStorage.getItem(STORE_KEY); } catch (e) {}
+    applyTheme(stored || (systemPrefersDark() ? "dark" : "light"), false);
+
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        applyTheme(root.getAttribute("data-bs-theme") === "dark" ? "light" : "dark", true);
+      });
+    }
+
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      var onChange = function (e) {
+        var saved = null;
+        try { saved = localStorage.getItem(STORE_KEY); } catch (err) {}
+        if (!saved) applyTheme(e.matches ? "dark" : "light", false);
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+    }
+  }
+
+  /* ---------------- disclosures ---------------- */
+
+  function initDisclosures() {
+    document.querySelectorAll(".disclosure").forEach(function (btn) {
+      var target = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!target) return;
+      btn.addEventListener("click", function () {
+        var open = btn.getAttribute("aria-expanded") === "true";
+        btn.setAttribute("aria-expanded", open ? "false" : "true");
+        target.hidden = open;
+      });
+    });
+  }
+
+  /* ---------------- service cards ---------------- */
+
+  function initServices() {
+    document.querySelectorAll(".service > button").forEach(function (btn) {
+      var card = btn.parentElement;
+      var sign = btn.querySelector(".sign");
+      btn.addEventListener("click", function () {
+        var open = card.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        if (sign) sign.textContent = open ? "\u2212" : "+";
+      });
+    });
+  }
+
+  /* ---------------- hero typewriter ---------------- */
+
+  function initRotator() {
+    var el = document.getElementById("rotator-text");
+    if (!el) return;
+
+    var phrases = [
+      "Customer satisfaction first",
+      "Mobile first development",
+      "Bullet proof CSS styling",
+      "Legacy support",
+      "Supporting major web browsers",
+      "Front/Backend solutions"
+    ];
+
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.textContent = phrases[0];
+      return;
+    }
+
+    var TYPE = 55, ERASE = 26, HOLD = 1700, GAP = 320;
+    var phrase = 0, chars = 0, erasing = false;
+
+    function step() {
+      var text = phrases[phrase];
+      chars += erasing ? -1 : 1;
+      el.textContent = text.slice(0, chars);
+
+      if (!erasing && chars === text.length) {
+        erasing = true;
+        setTimeout(step, HOLD);
+        return;
+      }
+      if (erasing && chars === 0) {
+        erasing = false;
+        phrase = (phrase + 1) % phrases.length;
+        setTimeout(step, GAP);
+        return;
+      }
+      setTimeout(step, erasing ? ERASE : TYPE);
+    }
+
+    el.textContent = "";
+    step();
+  }
+
+  /* ---------------- scroll spy ---------------- */
+
+  function initScrollSpy() {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.navbar .nav-link[href^="#"]'));
+    var sections = links
+      .map(function (a) { return document.querySelector(a.getAttribute("href")); })
+      .filter(Boolean);
+    if (!sections.length || !("IntersectionObserver" in window)) return;
+
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) {
+          var on = a.getAttribute("href") === "#" + entry.target.id;
+          a.classList.toggle("active", on);
+          if (on) { a.setAttribute("aria-current", "true"); } else { a.removeAttribute("aria-current"); }
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+
+    sections.forEach(function (s) { obs.observe(s); });
+  }
+
+  /* ---------------- reveal ---------------- */
+
+  function initReveal() {
+    var items = document.querySelectorAll(".reveal");
+    if (!items.length) return;
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("is-visible"); });
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+    items.forEach(function (el) { obs.observe(el); });
+  }
+
+  /* ---------------- boot ---------------- */
+
+  function boot() {
+    initTheme();
+    initDisclosures();
+    initServices();
+    initRotator();
+    initScrollSpy();
+    initReveal();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
