@@ -9,9 +9,8 @@
 font-family:system-ui,-apple-system,"Segoe UI",sans-serif}p{font-size:15px}a{color:#7cc6e8}</style>
 </head>
 <body>
-<p>Opening the current build… <a id="l" href="/">continue</a></p>
+<p>Opening the current build… <a id="l" href="/?v=28">continue</a></p>
 <script>
-  // fresh path every visit, so no cached document can be served
   var url = "/?v=" + Date.now();
   document.getElementById("l").href = url;
   location.replace(url);
