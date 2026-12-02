@@ -435,7 +435,10 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 .portrait {
   width: 100%;
+  height: auto;
   max-width: 340px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
   border-radius: 20px;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -454,17 +457,23 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 
 .flip {
+  display: block;
+  width: 100%;
   position: relative;
   perspective: 1200px;
-  background: none;
-  border: 0;
-  padding: 0;
   text-align: left;
   min-height: 210px;
   cursor: pointer;
+  border-radius: 16px;
+}
+
+.flip:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  outline-offset: 3px;
 }
 
 .flip-inner {
+  display: block;
   position: relative;
   width: 100%;
   height: 100%;
@@ -476,6 +485,7 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .flip.is-open .flip-inner { transform: rotateY(180deg); }
 
 .flip-face {
+  display: flex;
   position: absolute;
   inset: 0;
   border-radius: 16px;
@@ -1142,4 +1152,174 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
 
 @media (max-width: 767.98px) {
   .fde-block { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
+}
+
+/* ---------- agent architecture diagram ---------- */
+
+.agent-diagram {
+  margin: 0 0 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background-color: var(--surface);
+  padding: clamp(18px, 2.6vw, 30px);
+  box-shadow: var(--shadow-sm);
+}
+
+.diagram-head h3 {
+  font-size: 1.05rem;
+  margin: 0 0 .35rem;
+}
+
+.diagram-head p {
+  font-size: .88rem;
+  color: var(--muted);
+  margin: 0 0 1.4rem;
+}
+
+.diagram-grid {
+  display: grid;
+  grid-template-columns: 168px 32px 1fr;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.diag-agents { justify-content: center; }
+
+/* align the lower row with the host panel, not the page edge */
+.diagram-grid.lower {
+  grid-template-columns: 1fr 1fr;
+  margin-top: 1rem;
+  margin-left: 232px;
+  align-items: stretch;
+}
+
+.diag-box.wide { height: 100%; }
+
+.diag-col { display: flex; flex-direction: column; gap: .45rem; }
+
+.diag-agents { align-items: stretch; }
+
+.diag-label {
+  font-size: .66rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: .2rem;
+}
+
+.diag-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .15rem;
+  border: 1px solid color-mix(in srgb, var(--brand) 35%, var(--line));
+  background-color: color-mix(in srgb, var(--brand) 8%, var(--surface));
+  border-radius: 10px;
+  padding: .6rem .7rem;
+  font-size: .82rem;
+  color: var(--ink);
+}
+
+.diag-box b { font-weight: 700; font-size: .84rem; }
+.diag-box em { font-style: normal; font-size: .74rem; color: var(--muted); line-height: 1.35; }
+.diag-box.small {
+  padding: .45rem .6rem;
+  font-size: .78rem;
+  flex-direction: row;
+  align-items: center;
+  gap: .45rem;
+}
+.diag-box.muted { opacity: .65; }
+.diag-box.tiny { padding: .5rem .6rem; }
+
+.diag-box.purple {
+  border-color: color-mix(in srgb, #7b61ff 30%, var(--line));
+  background-color: color-mix(in srgb, #7b61ff 7%, var(--surface));
+}
+
+.diag-box.green {
+  border-color: color-mix(in srgb, #1f9d6b 30%, var(--line));
+  background-color: color-mix(in srgb, #1f9d6b 7%, var(--surface));
+}
+
+.diag-note {
+  font-size: .7rem;
+  color: var(--muted);
+  margin-top: .2rem;
+}
+
+.diag-arrow {
+  text-align: center;
+  color: color-mix(in srgb, var(--ink) 45%, transparent);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.diag-host {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: .9rem;
+  background-color: var(--surface-2);
+}
+
+.host-inner { display: flex; flex-direction: column; gap: .9rem; }
+
+.diag-flow {
+  display: grid;
+  grid-template-columns: 1fr 24px 1fr 24px 1fr;
+  gap: .3rem;
+  align-items: stretch;
+}
+
+.diag-flow .diag-box { justify-content: center; }
+
+.diag-icon {
+  display: flex;
+  align-items: center;
+  color: var(--brand);
+  margin-bottom: .1rem;
+}
+
+.diag-controls {
+  border: 1px dashed color-mix(in srgb, var(--ink) 18%, transparent);
+  border-radius: 12px;
+  padding: .7rem .8rem;
+}
+
+.control-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+}
+
+.diagram-takeaway {
+  display: flex;
+  gap: .9rem;
+  align-items: flex-start;
+  margin-top: 1.2rem;
+  padding: .9rem 1rem;
+  border-radius: 12px;
+  background-color: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line));
+  font-size: .86rem;
+}
+
+.diagram-takeaway b { color: var(--ink); }
+.diagram-takeaway .diag-icon { color: var(--brand); margin: 0; }
+.diagram-takeaway span { color: var(--text); }
+
+@media (max-width: 991.98px) {
+  .diagram-grid,
+  .diagram-grid.lower {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+  .diag-arrow { transform: rotate(90deg); }
+  .diag-agents { flex-direction: row; flex-wrap: wrap; }
+  .diag-agents .diag-label, .diag-agents .diag-note { flex-basis: 100%; }
+  .diag-flow { grid-template-columns: 1fr; }
+  .diag-flow .diag-arrow { transform: rotate(90deg); }
+  .control-row { grid-template-columns: 1fr; }
+  .diagram-takeaway { flex-direction: column; gap: .35rem; }
 }
