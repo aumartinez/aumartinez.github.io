@@ -1746,3 +1746,13 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
 
 .flow-note h4 { margin: 0 0 .5rem; font-size: 1rem; }
 .flow-note p { margin: 0; font-size: .9rem; color: var(--text); }
+
+
+/* ===== stale-build rescue (appended by v29) ===== */
+.hero-scene, .hero-art { display: none !important; }
+.services-grid, .about-cards, .case-grid { align-items: start !important; }
+.service.is-open { grid-column: 1 / -1 !important; }
+.portrait, .profile-photo { height: auto !important; }
+.flip { position: relative !important; aspect-ratio: 5 / 4 !important; min-height: 190px !important; }
+.flip-inner { position: absolute !important; inset: 0 !important; }
+.flip-face { position: absolute !important; inset: 0 !important; }

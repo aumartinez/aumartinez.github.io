@@ -1893,3 +1893,13 @@ html[data-bs-theme="dark"] .contact-card .btn-primary {
   .hero-stats strong { font-size: 1.25rem; }
   .hero-stats span { font-size: .68rem; line-height: 1.25; }
 }
+
+
+/* ===== stale-build rescue (appended by v29) ===== */
+.hero-scene, .hero-art { display: none !important; }
+.services-grid, .about-cards, .case-grid { align-items: start !important; }
+.service.is-open { grid-column: 1 / -1 !important; }
+.portrait, .profile-photo { height: auto !important; }
+.flip { position: relative !important; aspect-ratio: 5 / 4 !important; min-height: 190px !important; }
+.flip-inner { position: absolute !important; inset: 0 !important; }
+.flip-face { position: absolute !important; inset: 0 !important; }
