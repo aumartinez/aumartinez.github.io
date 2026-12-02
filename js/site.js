@@ -108,11 +108,12 @@
     });
   }
 
-  /* ---------------- hero rotator ---------------- */
+  /* ---------------- hero typewriter ---------------- */
 
   function initRotator() {
     var el = document.getElementById("rotator-text");
     if (!el) return;
+
     var phrases = [
       "Customer satisfaction first",
       "Mobile first development",
@@ -121,18 +122,36 @@
       "Supporting major web browsers",
       "Front/Backend solutions"
     ];
-    var i = 0;
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) return;
-    setInterval(function () {
-      i = (i + 1) % phrases.length;
-      el.style.opacity = "0";
-      setTimeout(function () {
-        el.textContent = phrases[i];
-        el.style.opacity = "1";
-      }, 260);
-    }, 3200);
-    el.style.transition = "opacity .25s ease";
+
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.textContent = phrases[0];
+      return;
+    }
+
+    var TYPE = 55, ERASE = 26, HOLD = 1700, GAP = 320;
+    var phrase = 0, chars = 0, erasing = false;
+
+    function step() {
+      var text = phrases[phrase];
+      chars += erasing ? -1 : 1;
+      el.textContent = text.slice(0, chars);
+
+      if (!erasing && chars === text.length) {
+        erasing = true;
+        setTimeout(step, HOLD);
+        return;
+      }
+      if (erasing && chars === 0) {
+        erasing = false;
+        phrase = (phrase + 1) % phrases.length;
+        setTimeout(step, GAP);
+        return;
+      }
+      setTimeout(step, erasing ? ERASE : TYPE);
+    }
+
+    el.textContent = "";
+    setTimeout(step, 400);
   }
 
   /* ---------------- scroll spy ---------------- */

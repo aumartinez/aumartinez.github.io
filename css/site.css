@@ -263,8 +263,29 @@ html[data-bs-theme="dark"] .theme-toggle .icon-moon { display: none; }
   margin-bottom: .6rem;
 }
 
-.hero .rotator span::before { content: "{ "; opacity: .6; }
-.hero .rotator span::after  { content: " }"; opacity: .6; }
+.hero .rotator::before { content: "{ "; opacity: .6; }
+.hero .rotator::after  { content: " }"; opacity: .6; }
+
+/* typewriter caret */
+#rotator-text::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 3px;
+  vertical-align: -.15em;
+  background-color: currentColor;
+  animation: caret-blink 1s step-end infinite;
+}
+
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #rotator-text::after { animation: none; }
+}
 
 .hero-stats {
   display: flex;

@@ -21,7 +21,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site.css?v=4">
+  <link rel="stylesheet" href="css/site.css?v=6">
 
   <script type="application/ld+json">
   {
@@ -638,9 +638,9 @@
         <p class="kicker">Automation</p>
         <h2>Automation I have set up</h2>
         <p class="lead-muted">
-          SmartBill runs utility operations for corporate housing operators: accounts, bills, payments and
-          tear-downs. Bills arrive by email and through vendor portals, and the platform I built ingests them
-          without anyone downloading a PDF. Here is the case, what I built, and what it changed.
+          A utility operations company was collecting bills by hand: someone signed in to each vendor portal,
+          downloaded the PDF, read it and retyped the account, period, amount and due date. Here is the case,
+          what I built, and what it changed.
         </p>
       </div>
 
@@ -661,7 +661,7 @@
             <li>An email path that pulls attachments from the inbox, resolves the provider's PDF password and decrypts it.</li>
             <li>A self-hosted Tesseract OCR instance on an AWS Lightsail box at $7/month, replacing a per-page outsourced OCR service.</li>
             <li>OCR and PDF text piped into an LLM that returns a fixed JSON schema — account, period, amount, due date, bill type — so nothing downstream parses a PDF.</li>
-            <li>Ingestion into the SmartBill API, with run states and a stage trail for every bill.</li>
+            <li>Ingestion into the company's billing API, with run states and a stage trail for every bill.</li>
           </ul>
         </article>
 
@@ -780,7 +780,7 @@
               <li><span class="num">03</span><h4>Sign in</h4><p>Playwright opens the vendor portal and authenticates with the stored account profile.</p></li>
               <li><span class="num">04</span><h4>Collect</h4><p>The runner navigates to the billing documents and downloads the latest PDF.</p></li>
               <li><span class="num">05</span><h4>Extract</h4><p>OCR plus an LLM prompt turn the PDF into structured fields: account, period, amount, due date.</p></li>
-              <li><span class="num">06</span><h4>Ingest</h4><p>The result posts to the SmartBill API and the bill lands on the customer's account.</p></li>
+              <li><span class="num">06</span><h4>Ingest</h4><p>The result posts to the company's API and the bill lands on the customer's account.</p></li>
               <li><span class="num">07</span><h4>Report</h4><p>Run state, stage trail and the document are stored, so any failure can be traced back to a step.</p></li>
             </ol>
           </div>
@@ -873,6 +873,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site.js?v=4"></script>
+<script src="js/site.js?v=6"></script>
 </body>
 </html>
