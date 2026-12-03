@@ -56,4 +56,4 @@ Ahrefs, Semrush, Figma, Photoshop, Illustrator, InDesign, AutoCAD.
 - Contact form: https://aumartinez.github.io/#contact
 - GitHub: https://github.com/aumartinez
 - LinkedIn: https://www.linkedin.com/in/aumartinez
-- Stack Overflow (Spanish): https://es.stackoverflow.com/users/136223/augustom
+- Stack Overflow (Spanish): https://es.stackoverflow.com/users/aumartinez
