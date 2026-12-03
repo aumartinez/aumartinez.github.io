@@ -1,0 +1,59 @@
+# Augusto Martinez — full-stack web developer and automation engineer
+
+> Full-stack developer since 2013. I build and maintain web platforms for agencies and
+> enterprise clients: custom WordPress themes, Laravel and Vue applications, and Playwright
+> automation pipelines that run in production. I work inside whatever stack the client or
+> agency already uses. Based in Central America, working remotely for US and UK clients.
+
+## Who this is for
+
+Agencies that need a senior engineer inside a client's WordPress estate; founders who need a
+technical counterpart and a shipped product; teams whose build has stalled.
+
+## What I do
+
+- [Frontend](https://aumartinez.github.io/#services): Vue 3 and TypeScript SPAs, responsive UI
+  built from Figma, Photoshop or AI mockups, animated components, cross-browser support.
+- [Backend](https://aumartinez.github.io/#services): Laravel and PHP applications, REST APIs,
+  third-party integrations, MySQL schema design and migrations, queues, authentication.
+- [WordPress](https://aumartinez.github.io/#services): custom themes and child themes, custom
+  post types, migrations, plugin vetting and hardening, Elementor / WPBakery / Divi builds.
+- [Automation](https://aumartinez.github.io/#automation): Playwright browser automation, email
+  and PDF ingestion, self-hosted Tesseract OCR, LLM extraction into a fixed JSON schema, API
+  ingestion, stage-level monitoring and failure recovery.
+- [Technical SEO and GEO](https://aumartinez.github.io/#services): semantic HTML, Core Web
+  Vitals, structured data, and content legibility for AI answer engines.
+
+## Selected work
+
+- [SmartBill](https://aumartinez.github.io/#projects) — utility billing platform for corporate
+  housing operators in the United States; Playwright automation across vendor portals.
+- Intelligent bill processing automation — [engineering case study](https://aumartinez.github.io/#automation):
+  browser automation, email ingestion, self-hosted OCR and LLM extraction into structured billing
+  data; OCR infrastructure down from a $4,000/year contract to $7/month.
+- Career sites for CareerBuilder (US, Europe, Asia) and TalentCare, including multi-brand
+  franchise setups for 42 North Dental and Party City Holdings.
+- Custom WordPress themes built from Figma: dreamed.ai, Jim Norman Law, DESAGICO, GameDay Vision.
+- American Financial & Tax — Vue application tracking COVID-19 refund case statuses.
+- Casa Ave Maria — Access database replacing paper registries, later adopted by the regional office.
+
+## How the automation work is built
+
+Each stage is specified before it is written: what the output must contain, what it must never
+guess, and how a failure should behave. Builds run as a review loop — spec and acceptance
+criteria, generate, check the result against them, then deploy. Nothing is submitted on trust.
+
+## Tools
+
+PHP, Laravel, Vue, TypeScript, JavaScript, HTML, CSS/Sass, WordPress, Elementor, WPBakery, Divi,
+Shopify, MySQL, PostgreSQL, MariaDB, Apache, Git, GitHub, GitLab, Bitbucket, Docker, Cloudflare,
+AWS Lightsail, Google Cloud, WP Engine, Linux over SSH, Playwright, Tesseract, JMeter, Jira,
+Asana, Trello, HubSpot, Salesforce, Google Tag Manager, Google Analytics, Google Search Console,
+Ahrefs, Semrush, Figma, Photoshop, Illustrator, InDesign, AutoCAD.
+
+## Contact
+
+- Contact form: https://aumartinez.github.io/#contact
+- GitHub: https://github.com/aumartinez
+- LinkedIn: https://www.linkedin.com/in/aumartinez
+- Stack Overflow (Spanish): https://es.stackoverflow.com/users/136223/augustom

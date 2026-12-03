@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# LLM / answer-engine summary
+# https://aumartinez.github.io/llms.txt
+
+Sitemap: https://aumartinez.github.io/sitemap.xml

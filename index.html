@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v59">
+<html lang="en" data-bs-theme="light" data-build="v61">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,7 @@
   <meta http-equiv="Expires" content="0">
   <title>Augusto Martinez — full-stack web developer &amp; automation</title>
   <meta name="description" content="Augusto Martinez, full-stack developer since 2013. Career sites for CareerBuilder and TalentCare, WordPress builds from Figma and Photoshop, Laravel and Vue applications, and Playwright automation pipelines.">
+  <link rel="alternate" type="text/markdown" href="https://aumartinez.github.io/llms.txt" title="Site summary for AI agents">
   <link rel="canonical" href="https://aumartinez.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Augusto Martinez — full-stack web developer">
@@ -46,7 +47,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site-v59.css">
+  <link rel="stylesheet" href="css/site-v61.css">
 
   <script type="application/ld+json">
   {
@@ -64,10 +65,113 @@
     ],
     "sameAs": [
       "https://github.com/aumartinez",
+      "https://www.linkedin.com/in/aumartinez",
       "https://es.stackoverflow.com/users/136223/augustom"
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aumartinez.github.io/#website",
+      "url": "https://aumartinez.github.io/",
+      "name": "AM\\CodeCraft",
+      "publisher": {
+        "@id": "https://aumartinez.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://aumartinez.github.io/",
+      "about": {
+        "@id": "https://aumartinez.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "name": "Augusto Martinez — full-stack web development and automation",
+      "url": "https://aumartinez.github.io/",
+      "founder": {
+        "@id": "https://aumartinez.github.io/#person"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Place",
+          "name": "Remote"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Frontend development",
+              "description": "Vue 3 and TypeScript single-page applications, responsive UI built from Figma, Photoshop or AI mockups, CSS and JavaScript animated widgets, form validation, cross-browser support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backend development",
+              "description": "Laravel and PHP applications, REST APIs and third-party integrations, MySQL schema design and data migrations, JWT authentication and permissions, queues and scheduled jobs."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WordPress development",
+              "description": "Custom themes and child themes, custom post types and taxonomies, migrations, plugin vetting and hardening, page builders including Elementor, WPBakery and Divi."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automation engineering",
+              "description": "Playwright browser automation, email and document ingestion, self-hosted Tesseract OCR, LLM extraction into structured JSON, and API ingestion with stage-level monitoring and failure recovery."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Technical SEO and generative engine optimization",
+              "description": "Semantic HTML, Core Web Vitals, structured data, and making content legible to AI answer engines."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://aumartinez.github.io/#person",
+      "@type": "Person",
+      "name": "Augusto Martinez",
+      "url": "https://aumartinez.github.io/",
+      "jobTitle": "Full-stack web developer",
+      "sameAs": [
+        "https://github.com/aumartinez",
+        "https://www.linkedin.com/in/aumartinez"
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <!-- build v14 -->
@@ -877,6 +981,20 @@
         </article>
       </div>
 
+      <div class="study-method">
+        <p class="kicker">How it was built</p>
+        <h3 class="block-title">Spec first, then review what comes back.</h3>
+        <p>
+          Every stage was specified before it was written: what the output must contain, what it must never guess,
+          and what should happen when a step fails. A model only answers the question it was actually asked, so most
+          of the work is writing that question down precisely enough to be answered.
+        </p>
+        <p>
+          The build runs as a review loop — spec and acceptance criteria, generate, check the result against them,
+          then deploy. Reviewed output is what reaches a customer's bill. Nothing is submitted on trust.
+        </p>
+      </div>
+
       <div class="study-outcomes">
         <h3 class="block-title">Business outcomes</h3>
         <ul class="outcome-list">
@@ -983,6 +1101,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site-v59.js"></script>
+<script src="js/site-v61.js"></script>
 </body>
 </html>
