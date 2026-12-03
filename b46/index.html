@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v39">
+<html lang="en" data-bs-theme="light" data-build="v46">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +46,7 @@
 
   <link rel="stylesheet" href="/css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="/css/font-awesome.css">
-  <link rel="stylesheet" href="/css/site-v39.css">
+  <link rel="stylesheet" href="/css/site-v46.css">
 
   <script type="application/ld+json">
   {
@@ -203,8 +203,7 @@
                 </div>
                 <div class="flip-face flip-back">
                   <h3>Training &amp; experience</h3>
-                  <p>Self-taught developer, 10+ years of experience, tens of projects shipped and more than
-                     10,000 lines of code written.</p>
+                  <p>Self-taught developer, 10+ years of experience: 5 web apps built and more than 100 sites shipped.</p>
                 </div>
               </div>
             </div>
@@ -288,6 +287,11 @@
               <li><img src="/img/icon-jquery.png" alt="" width="22" height="22">jQuery</li>
               <li><img src="/img/icon-vue.png" alt="" width="22" height="22">Vue</li>
               <li><img src="/img/icon-wp.png" alt="" width="22" height="22">WordPress</li>
+              <li><img src="/img/icon-elementor.svg" alt="" width="22" height="22">Elementor</li>
+              <li><img src="/img/icon-wpbakery.png" alt="" width="22" height="22">WPBakery</li>
+              <li><img src="/img/icon-divi.png" alt="" width="22" height="22">Divi</li>
+              <li><img src="/img/icon-shopify.svg" alt="" width="22" height="22">Shopify</li>
+              <li><img src="/img/icon-jmeter.svg" alt="" width="22" height="22">Apache JMeter</li>
             </ul>
           </div>
         </div>
@@ -312,6 +316,7 @@
               <li><img src="/img/icon-visualstudio.png" alt="" width="22" height="22">VS Code</li>
               <li><img src="/img/icon-notepad.png" alt="" width="22" height="22">Notepad++</li>
               <li><img src="/img/icon-postman.png" alt="" width="22" height="22">Postman</li>
+              <li><img src="/img/icon-putty.svg" alt="" width="22" height="22">PuTTY</li>
             </ul>
           </div>
         </div>
@@ -323,6 +328,9 @@
               <li><img src="/img/icon-aws.svg" alt="" width="22" height="22">AWS Lightsail &amp; EC2</li>
               <li><img src="/img/icon-cloudflare.svg" alt="" width="22" height="22">Cloudflare</li>
               <li><img src="/img/icon-linux.svg" alt="" width="22" height="22">Linux over SSH</li>
+              <li><img src="/img/icon-docker.svg" alt="" width="22" height="22">Docker</li>
+              <li><img src="/img/icon-wpengine.svg" alt="" width="22" height="22">WP Engine</li>
+              <li><img src="/img/icon-m365.svg" alt="" width="22" height="22">Microsoft 365 admin</li>
             </ul>
           </div>
         </div>
@@ -331,7 +339,8 @@
           <div class="tool-group">
             <h3>Design &amp; multimedia</h3>
             <ul class="tool-chips">
-              <li><img src="/img/icon-ps.png" alt="" width="22" height="22">Photoshop</li>
+                            <li><img src="/img/icon-figma.png" alt="" width="22" height="22">Figma</li>
+<li><img src="/img/icon-ps.png" alt="" width="22" height="22">Photoshop</li>
               <li><img src="/img/icon-ai.png" alt="" width="22" height="22">Illustrator</li>
               <li><img src="/img/icon-id.png" alt="" width="22" height="22">InDesign</li>
               <li><img src="/img/icon-autocad.png" alt="" width="22" height="22">AutoCAD 2D</li>
@@ -532,115 +541,186 @@
       <div id="projects-carousel" class="carousel slide" data-bs-ride="false" data-bs-touch="true">
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-01.png" alt="Career site shown on desktop" width="925" height="600">
-              <img class="mob" src="/img/mobile-01.png" alt="Same career site on mobile" width="500" height="600">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-smartbill.jpg" alt="SmartBill dashboard preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Product · Automation</p>
+                <h3>SmartBill</h3>
+                <p class="project-story">A platform for corporate-housing operators to run utility operations: properties and locations, bills and refunds, and a needs-attention queue that surfaces SLA exceptions and missing documents. I built it, including the automation that signs in to vendor portals, reads each bill and posts it as structured data.</p>
+                <ul class="project-tags"><li>Laravel</li><li>Vue</li><li>Playwright</li></ul>
+                <a class="project-link" href="https://smartbill.tech" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-02.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-02.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-partycity.jpg" alt="Party City Holdings careers site preview" width="855" height="535">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Careers site · Retail · CareerBuilder era</p>
+                <h3>Party City Holdings</h3>
+                <p class="project-story">A custom build from my eight years at CareerBuilder. The site is retired, so this card represents that era rather than a live link. HTML, CSS and JavaScript were all hand-written inside PencilBlue — CareerBuilder's own CMS — with semantic markup and responsive layouts held to best practices: it scored 100 for Accessibility, Best Practices and SEO in Lighthouse.</p>
+                <ul class="project-tags"><li>PencilBlue</li><li>Hand-coded</li><li>Lighthouse 100</li><li>Bootstrap</li></ul>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-03.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-03.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-42north.jpg" alt="42 North Dental careers page preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Careers site · Healthcare</p>
+                <h3>42 North Dental</h3>
+                <p class="project-story">A TalentCare careers site for 42 North Dental built around multi-brand support: the main page is the hub for every franchise, job postings hang off custom per-brand resources, and opening a job lands on that brand's own page and URL. That replaced the original proposal of filtered, parameterised URLs.</p>
+                <ul class="project-tags"><li>TalentCare</li><li>Multi-brand</li><li>Custom build</li></ul>
+                <a class="project-link" href="https://42northdentaljobs.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-04.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-04.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-desagico.jpg" alt="DESAGICO website preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Corporate site · Professional services</p>
+                <h3>DESAGICO</h3>
+                <p class="project-story">A Spanish-language site for a legal and tax strategy network. I took a Photoshop design and turned it into a custom WordPress theme, then set up Google Search Console and Bing and got them into a strong organic position — with the WhatsApp line as the main call to action.</p>
+                <ul class="project-tags"><li>WordPress</li><li>Custom theme</li><li>SEO · Search Console</li></ul>
+                <a class="project-link" href="https://desagico.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-05.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-05.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-vision.jpg" alt="Game Day Vision website preview" width="1418" height="758">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Agency build · Nonprofit</p>
+                <h3>Game Day Vision</h3>
+                <p class="project-story">Built at a WordPress agency, pixel perfect from the Figma design. The team sized everything in vw so the layout held on any device, but every value had to be converted by hand through a browser tool — a step they had done for years. I wrote a small SASS function that did the conversion at build time instead, and it was highlighted as an innovative practice within the team. No frameworks were allowed either, so the page stayed lean and hand-built for load performance.</p>
+                <ul class="project-tags"><li>WordPress</li><li>SASS</li><li>No frameworks</li></ul>
+                <a class="project-link" href="https://gamedayvision.org.uk/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-06.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-06.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-americanfinancial.jpg" alt="American Financial &amp; Tax website preview" width="1091" height="682">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Vue app · Case tracking</p>
+                <h3>American Financial &amp; Tax</h3>
+                <p class="project-story">Before the app, every case in their COVID-19 refund program lived in spreadsheets. Nothing else was handed over — no spec, no design — so the app was built from the concept up: a Vue app that follows each case through its steps, with status, owner and dates in one working view.</p>
+                <ul class="project-tags"><li>Vue</li><li>Case tracking</li><li>Internal tool</li></ul>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-07.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-07.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-casaavemaria.jpg" alt="Casa Ave Maria sponsorship database preview" width="1536" height="1024">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Database app · Nonprofit</p>
+                <h3>Casa Ave Maria — Sponsorship Program</h3>
+                <p class="project-story">The sponsorship registry lived on paper — long lists typed on typewriters. I moved it to spreadsheets, then into an Access database that holds every sponsored child and family, pulls the reports the office needs and assigns work to staff. It worked well enough that the regional main office adopted it.</p>
+                <ul class="project-tags"><li>MS Access</li><li>Data migration</li><li>Reporting</li></ul>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/desktop-08.png" alt="Career site shown on desktop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/mobile-08.png" alt="Same career site on mobile" width="500" height="600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-dreamed.jpg" alt="dreamed MODI website preview" width="1420" height="748">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Design + build · Medical device</p>
+                <h3>dreamed</h3>
+                <p class="project-story">Designed from scratch in Figma and handed to the client for feedback before a line of code, then built as a custom WordPress theme. The piece worth pointing at is the category finder: custom post types organise the articles by category, so the resource hub stays browsable as it grows.</p>
+                <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>Custom post types</li></ul>
+                <a class="project-link" href="https://dreamed.ai" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/project-smartbill.png" alt="SmartBill billing dashboard on a laptop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/project-smartbill-phone.png" alt="SmartBill account overview on a phone" width="788" height="1600" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-jimnorman.jpg" alt="Jim Norman Law website preview" width="1436" height="762">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Law firm site · Client work via Legal Logistics</p>
+                <h3>Jim Norman Law</h3>
+                <p class="project-story">A probate and estate-planning firm in Austin, Texas. Legal Logistics Consulting manages a group of clients like this one, and for Jim Norman the design was built out fully in Figma, then implemented as a custom WordPress theme with SEO, GEO and agentic-browsing practices applied from the start.</p>
+                <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>SEO · GEO</li></ul>
+                <a class="project-link" href="https://jnormanlaw.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
           <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/project-partycity.png" alt="Party City careers site on a laptop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/project-partycity-phone.png" alt="Party City job search on a phone" width="394" height="800" loading="lazy">
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/project-42north.png" alt="42 North Dental careers site on a laptop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/project-42north-phone.png" alt="42 North Dental jobs on a phone" width="393" height="798" loading="lazy">
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/project-desagico.png" alt="DESAGICO site on a laptop" width="925" height="600" loading="lazy">
-              <img class="mob" src="/img/project-desagico-phone.png" alt="DESAGICO on a phone" width="393" height="798" loading="lazy">
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="project-slide">
-              <img class="desk" src="/img/project-vision.png" alt="Game Day Vision site on a laptop" width="799" height="518" loading="lazy">
-              <img class="mob" src="/img/project-vision-phone.png" alt="Game Day Vision on a phone" width="788" height="1600" loading="lazy">
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="project-slide solo">
-              <img class="desk" src="/img/project-aa.png" alt="American Airlines application status page" width="939" height="539" loading="lazy">
-            </div>
+            <article class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-djmixer.jpg" alt="YouTube DJ Mixer interface" width="1432" height="764">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Fun project · Vibe coded</p>
+                <h3>YouTube DJ Mixer</h3>
+                <p class="project-story">Two decks, one queue and an auto-crossfade over the YouTube API. Built in a few hours with AI assistance — vibe coded inside the OpenCode harness with DeepSeek as the coding model. The point isn't the code, it's the process: scoping and directing the model until the mixer actually behaved.</p>
+                <ul class="project-tags"><li>OpenCode</li><li>DeepSeek</li><li>Vibe coding</li></ul>
+                <a class="project-link" href="https://aumartinez.github.io/youtube-dj/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
         </div>
 
-                <button class="carousel-control-prev" type="button" data-bs-target="#projects-carousel" data-bs-slide="prev">
+        <div class="carousel-indicators position-static mt-4">
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="SmartBill"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="1" aria-label="Party City Holdings"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="2" aria-label="42 North Dental"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="3" aria-label="DESAGICO"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="4" aria-label="Game Day Vision"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="5" aria-label="American Financial & Tax"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="6" aria-label="Casa Ave Maria — Sponsorship Program"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="7" aria-label="dreamed"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="8" aria-label="Jim Norman Law"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="9" aria-label="YouTube DJ Mixer"></button>
+        </div>
+
+        <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#projects-carousel" data-bs-slide="prev">
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
           <span class="visually-hidden">Previous project</span>
         </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#projects-carousel" data-bs-slide="next">
+
+        <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#projects-carousel" data-bs-slide="next">
           <span class="carousel-control-next-icon" aria-hidden="true"></span>
           <span class="visually-hidden">Next project</span>
         </button>
-
-        <div class="carousel-indicators position-static mt-4">
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Project 1"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="1" aria-label="Project 2"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="2" aria-label="Project 3"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="3" aria-label="Project 4"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="4" aria-label="Project 5"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="5" aria-label="Project 6"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="6" aria-label="Project 7"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="7" aria-label="Project 8"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="8" aria-label="Project 9"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="9" aria-label="Project 10"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="10" aria-label="Project 11"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="11" aria-label="Project 12"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="12" aria-label="Project 13"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="13" aria-label="Project 14"></button>
-        </div>
       </div>
     </div>
   </section>
@@ -777,6 +857,6 @@
 </footer>
 
 <script src="/js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="/js/site-v39.js"></script>
+<script src="/js/site-v46.js"></script>
 </body>
 </html>
