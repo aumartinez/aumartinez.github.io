@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v47">
+<html lang="en" data-bs-theme="light" data-build="v48">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +46,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site-v47.css">
+  <link rel="stylesheet" href="css/site-v48.css">
 
   <script type="application/ld+json">
   {
@@ -260,6 +260,7 @@
               <li><img src="img/icon-openai.svg" alt="" width="22" height="22">ChatGPT</li>
               <li><img src="img/icon-opencode.svg" alt="" width="22" height="22"> OpenCode</li>
               <li><img src="img/icon-claude.svg" alt="" width="22" height="22">Claude</li>
+              <li><img src="img/icon-deepseek.svg" alt="" width="22" height="22">DeepSeek</li>
               <li><img src="img/icon-hermes.png" alt="" width="22" height="22"> Hermes</li>
               <li><img src="img/icon-opencode.svg" alt="" width="22" height="22"> Gentle AI + OpenCode</li>
             </ul>
@@ -303,6 +304,7 @@
               <li><img src="img/icon-php.png" alt="" width="22" height="22">PHP</li>
               <li><img src="img/icon-laravel.png" alt="" width="22" height="22">Laravel</li>
               <li><img src="img/icon-mysql.png" alt="" width="22" height="22">MySQL</li>
+              <li><img src="img/icon-postgresql.svg" alt="" width="22" height="22">PostgreSQL</li>
               <li><img src="img/icon-mariadb.png" alt="" width="22" height="22">MariaDB</li>
               <li><img src="img/icon-apache.png" alt="" width="22" height="22">Apache</li>
             </ul>
@@ -325,7 +327,7 @@
           <div class="tool-group">
             <h3>Infrastructure</h3>
             <ul class="tool-chips">
-              <li><img src="img/icon-aws.svg" alt="" width="22" height="22">AWS Lightsail &amp; EC2</li>
+              <li><img src="img/icon-aws.svg" alt="" width="22" height="22">AWS Lightsail</li>
               <li><img src="img/icon-cloudflare.svg" alt="" width="22" height="22">Cloudflare</li>
               <li><img src="img/icon-linux.svg" alt="" width="22" height="22">Linux over SSH</li>
               <li><img src="img/icon-docker.svg" alt="" width="22" height="22">Docker</li>
@@ -421,6 +423,8 @@
               <li>Career sites: dozens for CareerBuilder (USA, Europe, Asia), 10+ for TalentCare</li>
               <li>Ongoing upkeep for agencies and their clients' sites</li>
               <li>Organic SEO and GEO (AI answer engines) improvements</li>
+              <li>Security on every build: plugins vetted before they go in, login and header hardening, and a Cloudflare WAF in front of the site</li>
+              <li>Hack recovery: restored compromised sites from backups, found and closed the entry point, and put the measures in place that prevented it recurring</li>
               <li>Plugin setup &amp; custom functionality</li>
               <li>Content structure &amp; migrations</li>
             </ul>
@@ -551,7 +555,8 @@
                 <p class="kicker">Product · Automation</p>
                 <h3>SmartBill</h3>
                 <p class="project-story">A platform for corporate-housing operators to run utility operations: properties and locations, bills and refunds, and a needs-attention queue that surfaces SLA exceptions and missing documents. I built it, including the automation that signs in to vendor portals, reads each bill and posts it as structured data.</p>
-                <ul class="project-tags"><li>Laravel</li><li>Vue</li><li>Playwright</li></ul>
+                <p class="project-story project-story--sub">Built with AI assistance throughout — chat at first, now a model working directly in the codebase: I write the spec and acceptance criteria, it returns the changes, I check them against the spec and deploy to production.</p>
+                <ul class="project-tags"><li>Laravel</li><li>Vue</li><li>Playwright</li><li>Agentic build</li></ul>
                 <a class="project-link" href="https://smartbill.tech" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
             </article>
@@ -726,55 +731,127 @@
   </section>
 
   <!-- ============================ AUTOMATION ============================ -->
-  <section id="automation" class="section">
+  <section id="automation" class="section section--case">
     <div class="container">
       <div class="section-head">
-        <p class="kicker">Automation</p>
-        <h2>Automation I have set up</h2>
+        <p class="kicker">Automation / Engineering case study</p>
+        <h2>Intelligent bill processing automation</h2>
         <p class="lead-muted">
-          A utility operations company was collecting bills by hand: someone signed in to each vendor portal,
-          downloaded the PDF, read it and retyped the account, period, amount and due date. Here is the case,
-          what I built, and what it changed.
+          An end-to-end automation system that turns utility bills from vendor portals and email attachments into
+          structured billing data, reducing manual processing and operational cost.
         </p>
       </div>
 
-      <div class="case-grid">
-        <article class="case reveal">
-          <h3>The need</h3>
+      <div class="study-metrics">
+        <div class="metric">
+          <strong>$4,000<span>/year</span></strong>
+          <p>Previous OCR service budget</p>
+        </div>
+        <div class="metric">
+          <strong>$7<span>/month</span></strong>
+          <p>Self-hosted OCR infrastructure</p>
+        </div>
+        <div class="metric">
+          <strong>97.9<span>%</span></strong>
+          <p>Estimated OCR cost reduction</p>
+        </div>
+      </div>
+      <p class="metric-note">
+        Cost reduction compares the previous annual OCR budget with the annualised infrastructure cost. It does not
+        represent the total cost of operating the automation system.
+      </p>
+
+      <h3 class="block-title">How a bill moves through the system</h3>
+      <ol class="pipeline">
+        <li class="stage">
+          <p class="stage-num">Stage 1</p>
+          <h4>Collection</h4>
+          <ul>
+            <li>Vendor portals</li>
+            <li>Playwright browser automation</li>
+            <li>Email attachments</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 2</p>
+          <h4>Document processing</h4>
+          <ul>
+            <li>PDF extraction</li>
+            <li>Password resolution and decryption</li>
+            <li>Tesseract OCR when required</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 3</p>
+          <h4>AI extraction</h4>
+          <ul>
+            <li>LLM-based data extraction</li>
+            <li>Fixed JSON schema</li>
+            <li>Structured billing information</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 4</p>
+          <h4>Integration</h4>
+          <ul>
+            <li>Billing API</li>
+            <li>Automated bill ingestion</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="pipeline-monitor">
+        <span class="monitor-label">Applies across every stage</span>
+        <strong>Execution monitoring</strong> · Stage tracking · Failure recovery
+      </p>
+
+      <div class="case-pair">
+        <article class="case-block">
+          <p class="kicker">The challenge</p>
+          <h3>Manual processing doesn't scale.</h3>
           <p>
-            Bills arrived by email and behind a dozen vendor portals. For a handful of accounts a person can keep
-            up; for a growing client base it does not scale, and every manual read is a chance to bill the wrong
-            number.
+            Utility bills arrived through email and multiple vendor portals. Staff downloaded the documents,
+            extracted the billing information and entered it into the billing platform by hand.
+          </p>
+          <p>
+            As the client base grew, that process took longer and left more room for data-entry errors.
           </p>
         </article>
 
-        <article class="case reveal">
-          <h3>What I built</h3>
-          <ul>
-            <li>A Playwright runner per vendor account that signs in, downloads the latest bill and records every stage.</li>
-            <li>An email path that pulls attachments from the inbox, resolves the provider's PDF password and decrypts it.</li>
-            <li>A self-hosted Tesseract OCR instance on an AWS Lightsail box at $7/month, replacing a per-page outsourced OCR service.</li>
-            <li>OCR and PDF text piped into an LLM that returns a fixed JSON schema — account, period, amount, due date, bill type — so nothing downstream parses a PDF.</li>
-            <li>Ingestion into the company's billing API, with run states and a stage trail for every bill.</li>
-          </ul>
-        </article>
-
-        <article class="case reveal">
-          <h3>What it changed</h3>
-          <ul>
-            <li>Bills land with nobody downloading or retyping them.</li>
-            <li>The outsourced OCR service carried a $4,000 annual budget. The replacement runs on a $7/month Lightsail instance — under 2% of that, with no per-page fees.</li>
-            <li>Failures point at the stage that broke, so retries and fixes are targeted instead of blind.</li>
-            <li>The same shape works for any company whose documents arrive by email or through a portal.</li>
-          </ul>
+        <article class="case-block">
+          <p class="kicker">The solution</p>
+          <h3>Automated document intelligence.</h3>
+          <p>
+            One pipeline combines browser automation, email ingestion, PDF processing, self-hosted OCR and AI-powered
+            extraction. Structured billing information is submitted to the company's billing API automatically, with
+            execution monitoring and stage-level tracking behind it.
+          </p>
         </article>
       </div>
 
-      
+      <div class="study-outcomes">
+        <h3 class="block-title">Business outcomes</h3>
+        <ul class="outcome-list">
+          <li>Manual document downloads and data entry removed from the process.</li>
+          <li>OCR infrastructure cost down from a service contract to a single small server.</li>
+          <li>No per-page OCR fees.</li>
+          <li>Failures surface at the stage that broke instead of at the end of the month.</li>
+          <li>Retries and fixes are targeted rather than blind.</li>
+          <li>A reusable shape for any workflow where documents arrive by email or through a portal.</li>
+        </ul>
+      </div>
 
-      
-
-          </div>
+      <div class="study-stack">
+        <h3 class="block-title">Technology stack</h3>
+        <ul class="project-tags">
+          <li>Playwright</li>
+          <li>Tesseract OCR</li>
+          <li>LLM extraction</li>
+          <li>Laravel</li>
+          <li>MySQL</li>
+          <li>AWS Lightsail</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <!-- ============================ CLIENTS ============================ -->
@@ -857,6 +934,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site-v47.js"></script>
+<script src="js/site-v48.js"></script>
 </body>
 </html>
