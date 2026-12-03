@@ -988,11 +988,11 @@ html[data-bs-theme="dark"] .chip-red   { background-color: #3a1814; color: #f0ad
   list-style: none;
   padding: 0;
   margin: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-items: center;
-  gap: 1.6rem 1rem;
+  justify-content: center;
+  gap: 1.6rem 2.6rem;
 }
 
 .clients li {
