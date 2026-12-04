@@ -1,0 +1,1192 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light" data-build="v97">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Augusto Martinez — full-stack web developer &amp; automation</title>
+  <meta name="description" content="Full-stack developer since 2013: career sites, WordPress and Laravel builds, and automation pipelines running in production.">
+  <link rel="alternate" type="text/markdown" href="https://aumartinez.github.io/llms.txt" title="Site summary for AI agents">
+  <link rel="canonical" href="https://aumartinez.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Augusto Martinez — full-stack web developer">
+  <meta property="og:description" content="Career sites, WordPress builds and Playwright automation pipelines. Building for agencies and enterprise clients since 2013.">
+  <meta property="og:url" content="https://aumartinez.github.io/">
+  <meta property="og:image" content="https://aumartinez.github.io/img/profile-augusto.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/img/apple-icon.png">
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <script>
+    /* self-heal stale HTML: compare this document's build with version.txt */
+    (function () {
+      if (!window.fetch) return;
+      var here = document.documentElement.getAttribute("data-build");
+      fetch("version.txt?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.text(); })
+        .then(function (v) {
+          var want = (v || "").trim();
+          if (!want || want === here) return;
+          var key = "build-reload-" + want;
+          try {
+            if (sessionStorage.getItem(key)) return;
+            sessionStorage.setItem(key, "1");
+          } catch (e) {}
+          var url = location.pathname + (location.search ? location.search + "&" : "?") + "b=" + want;
+          location.replace(url);
+        })
+        .catch(function () {});
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/bootstrap-5.3.3.min.css">
+  <link rel="stylesheet" href="/css/font-awesome.css">
+  <link rel="stylesheet" href="/css/site-v97.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Augusto Martinez",
+    "url": "https://aumartinez.github.io/",
+    "image": "https://aumartinez.github.io/img/profile-augusto.jpg",
+    "jobTitle": "Full-stack web developer",
+    "description": "Full-stack developer since 2013. Career sites for CareerBuilder and TalentCare, WordPress builds from Figma and Photoshop, Laravel and Vue applications, and the platform behind SmartBill, a managed utility-operations service.",
+    "knowsAbout": ["PHP", "Laravel", "Vue.js", "TypeScript", "WordPress", "MySQL", "Playwright browser automation", "LLM document extraction", "technical SEO", "generative engine optimization"],
+    "worksFor": [
+      { "@type": "Organization", "name": "TalentCare" },
+      { "@type": "Organization", "name": "SmartBill", "url": "https://smartbill.tech" }
+    ],
+    "sameAs": [
+      "https://github.com/aumartinez",
+      "https://www.linkedin.com/in/aumartinez",
+      "https://es.stackoverflow.com/users/aumartinez"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://aumartinez.github.io/#website",
+      "url": "https://aumartinez.github.io/",
+      "name": "AM\\CodeCraft",
+      "publisher": {
+        "@id": "https://aumartinez.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://aumartinez.github.io/",
+      "about": {
+        "@id": "https://aumartinez.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "name": "Augusto Martinez — full-stack web development and automation",
+      "url": "https://aumartinez.github.io/",
+      "founder": {
+        "@id": "https://aumartinez.github.io/#person"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Place",
+          "name": "Remote"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Frontend development",
+              "description": "Vue 3 and TypeScript single-page applications, responsive UI built from Figma, Photoshop or AI mockups, CSS and JavaScript animated widgets, form validation, cross-browser support."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backend development",
+              "description": "Laravel and PHP applications, REST APIs and third-party integrations, MySQL schema design and data migrations, JWT authentication and permissions, queues and scheduled jobs."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WordPress development",
+              "description": "Custom themes and child themes, custom post types and taxonomies, migrations, plugin vetting and hardening, page builders including Elementor, WPBakery and Divi."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automation engineering",
+              "description": "Playwright browser automation, email and document ingestion, self-hosted Tesseract OCR, LLM extraction into structured JSON, and API ingestion with stage-level monitoring and failure recovery."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Technical SEO and generative engine optimization",
+              "description": "Semantic HTML, Core Web Vitals, structured data, and making content legible to AI answer engines."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@id": "https://aumartinez.github.io/#person",
+      "@type": "Person",
+      "name": "Augusto Martinez",
+      "url": "https://aumartinez.github.io/",
+      "jobTitle": "Full-stack web developer",
+      "sameAs": [
+        "https://github.com/aumartinez",
+        "https://www.linkedin.com/in/aumartinez"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- build v14 -->
+
+<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+
+<header class="site-header fixed-top">
+  <nav class="navbar navbar-expand-lg py-2" aria-label="Primary">
+    <div class="container nav-shell">
+      <a class="navbar-brand" href="#home">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <path d="M32 2 L36.8 13 L36.8 36.5 H27.2 V13 Z" fill="currentColor"/>
+          <path d="M17 36.5 H47 A2.4 2.4 0 0 1 47 41.3 H17 A2.4 2.4 0 0 1 17 36.5 Z" fill="currentColor"/>
+          <path d="M29.4 41.3 H34.6 V51 H29.4 Z" fill="currentColor"/>
+          <path d="M32 51 L36.2 55.4 L32 59.8 L27.8 55.4 Z" fill="currentColor"/>
+        </svg>
+        <span>AM\CodeCraft</span>
+      </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <button class="theme-toggle" id="theme-toggle" type="button"
+                    aria-pressed="false" aria-label="Switch to dark theme">
+              <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+              </svg>
+              <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4.2"/>
+                <path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/>
+              </svg>
+            </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#automation">Automation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============================ HOME ============================ -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="kicker">Full-stack developer &middot; since 2013</p>
+          <h1>Hassle-free web development</h1>
+          <p class="rotator"><span id="rotator-text">Customer satisfaction first</span></p>
+          <p class="visually-hidden" id="rotator-static">I work on customer satisfaction first, clean code, and things that keep running.</p>
+          <p class="hero-now"><span class="dot" aria-hidden="true"></span>Currently building with agentic workflows — spec, review, deploy.</p>
+          <p class="lead-muted">
+            Need help setting up your website? Do not want to struggle with all the techie jargon with your
+            Internet Service Provider and Web Hosting services? I'm here to give you a hand (or both).
+          </p>
+          <p class="hero-keys">
+            <strong>You bring the idea and the budget. I hand back the keys</strong> — the site, the hosting, the
+            domain, the security and the monitoring, running without you having to learn what any of it is called.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a class="btn btn-primary" href="#contact">Start a project</a>
+            <a class="btn btn-outline-ink" href="#services" aria-label="See services I take on">See services</a>
+          </div>
+
+        </div>
+
+        <div class="col-lg-4 offset-lg-1">
+          <div class="hero-stats">
+            <div><strong>2013</strong><span>shipping since</span></div>
+            <div><strong>100+</strong><span>career sites built</span></div>
+            <div><strong>10+</strong><span>years consulting</span></div>
+          </div>
+        </div>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-4">
+          <img class="portrait" src="/img/profile-augusto.jpg"
+               srcset="/img/profile-augusto-sm.jpg 440w, /img/profile-augusto.jpg 880w"
+               sizes="(max-width: 991px) 70vw, 340px"
+               width="880" height="1100" alt="Augusto Martinez">
+        </div>
+        <div class="col-lg-8">
+          <p class="kicker">About me</p>
+          <h2>Just in case you were wondering</h2>
+          <p class="lead-muted">
+            Yes, I'm a geek with a passion for web technologies — and I've been getting paid for it since 2013.
+          </p>
+
+          <button class="disclosure" type="button" aria-expanded="false" aria-controls="about-more">
+            More about my background <span class="caret" aria-hidden="true"></span>
+          </button>
+
+          <div id="about-more" hidden>
+            <p>
+              I'm Augusto Martinez, a full-stack developer. I've worked in PHP, Laravel, Vue and WordPress
+              since 2013, and built career sites for CareerBuilder across the US, Europe and Asia.
+            </p>
+            <p>
+              I spent more than ten years as a technical consultant on social programs. Today I maintain career
+              sites for TalentCare, and I built the platform behind SmartBill — a managed utility-operations
+              service for corporate housing operators in the United States.
+            </p>
+            <p>
+              Most of my work is for agencies that need someone to look after their clients' WordPress sites:
+              new pages and templates, plugin work, migrations, and the technical SEO that keeps those sites
+              findable — including GEO, the AI answer engines.
+
+            <p>
+              The agency I work with most is Legal Logistics Consulting, a legal-marketing firm: I design and build
+              the sites for their law-firm clients, and Jim Norman Law on this page is one of them.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
+              <div class="flip-inner">
+                <div class="flip-face flip-front">
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-user-circle"></i></span>
+                  <h3>Training &amp; experience</h3>
+                  <span class="flip-hint">Tap to read</span>
+                </div>
+                <div class="flip-face flip-back" aria-hidden="true">
+                  <p class="flip-title">Training &amp; experience</p>
+                  <p>Self-taught developer, 10+ years in: more than 100 sites shipped — most of them career sites — plus 5 web apps.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
+              <div class="flip-inner">
+                <div class="flip-face flip-front">
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-wrench"></i></span>
+                  <h3>Skills</h3>
+                  <span class="flip-hint">Tap to read</span>
+                </div>
+                <div class="flip-face flip-back" aria-hidden="true">
+                  <p class="flip-title">Skills</p>
+                  <p>From a small business ad to share on your social networks to your own website, I have the
+                     tools and the skills to help you with it.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
+              <div class="flip-inner">
+                <div class="flip-face flip-front">
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-coffee"></i></span>
+                  <h3>Hobbies</h3>
+                  <span class="flip-hint">Tap to read</span>
+                </div>
+                <div class="flip-face flip-back" aria-hidden="true">
+                  <p class="flip-title">Hobbies</p>
+                  <p>Coffee lover, husband and father to three children. I love watching movies, playing chess and,
+                     of course, coding and learning about new technologies.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="designer-head reveal">
+        <p class="kicker">Also on the team</p>
+        <h3>About my design associate</h3>
+        <p class="lead-muted">
+          The design half of the work is not mine. María has been doing it alongside me for years.
+        </p>
+      </div>
+
+      <div class="designer-panel reveal">
+        <div class="designer-portrait">
+          <img src="/img/designer-maria.jpg" alt="María Rojas" width="400" height="400" loading="lazy">
+        </div>
+        <div class="designer-body">
+          <h4 class="designer-name">María Rojas</h4>
+          <p class="designer-role">Graphic &amp; UI designer · brand, web and interface</p>
+          <p>
+            María has worked with me on the design side of client projects for years. She takes the branding, the
+            logo, the page and interface design, and the social and digital assets that go with them — compositions,
+            typography, colour and layout — and hands over a design a developer can build from.
+          </p>
+          <p>
+            dreamed.ai and Jim Norman Law on this page are both hers. When a project needs a designer, she does the
+            visual work and I build it.
+          </p>
+          <button class="disclosure" type="button" aria-expanded="false" aria-controls="maria-more">
+            More about María <span class="caret" aria-hidden="true"></span>
+          </button>
+          <div id="maria-more" hidden>
+            <p>
+              I'm María Rojas, a creative person with a passion for design. I enjoy turning ideas into visually
+              appealing and functional concepts, paying attention to every detail to capture the essence of each
+              project.
+            </p>
+            <p>
+              My work focuses on graphic design, logo design, branding, website design, user interface design,
+              social media content, and digital graphic assets. I enjoy experimenting with compositions, typography
+              and colour palettes to bring new ideas to life.
+            </p>
+            <p>
+              I believe that learning new things is part of discovering the world around us, exploring new
+              possibilities, and finding different ways to create. Every experience is an opportunity to grow,
+              innovate, and take creativity one step further.
+            </p>
+          </div>
+
+          <ul class="designer-links">
+            <li><a href="https://www.behance.net/gallery/212534577/Portafolio-Maria-Rojas_EN" target="_blank" rel="noopener noreferrer">Graphic design portfolio<span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.behance.net/gallery/240404259/Portafolio-Ui-Maria-Rojas_EN" target="_blank" rel="noopener noreferrer">UI design portfolio<span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+  </div>
+  </section>
+
+  <!-- ============================ TOOLS ============================ -->
+  <section id="tools" class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Tools</p>
+        <h2>What I work with</h2>
+        <p class="lead-muted">The stack I use day to day, plus the AI tooling I now build with.</p>
+        <p class="tools-note">Every agency has its own setup: its own hosting, its own page builder, its own ticketing and analytics. <strong>I adapt to whatever they use.</strong> Most of these tools I learned because a client's site already ran on them. The build underneath stays the same: semantic HTML, performance, security, accessibility.</p>
+      </div>
+
+      <div class="tools-flow">
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>AI development</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-openai.svg" alt="" width="22" height="22">ChatGPT</li>
+              <li><img src="/img/icon-opencode.svg" alt="" width="22" height="22"> OpenCode</li>
+              <li><img src="/img/icon-claude.svg" alt="" width="22" height="22">Claude</li>
+              <li><img src="/img/icon-deepseek.svg" alt="" width="22" height="22">DeepSeek</li>
+              <li><img src="/img/icon-hermes.png" alt="" width="22" height="22"> Hermes</li>
+              <li><img src="/img/icon-opencode.svg" alt="" width="22" height="22"> Gentle AI + OpenCode</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Frontend languages</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-html5.png" alt="" width="22" height="22">HTML 5</li>
+              <li><img src="/img/icon-css3.png" alt="" width="22" height="22">CSS 3</li>
+              <li><img src="/img/icon-js.png" alt="" width="22" height="22">JavaScript</li>
+              <li><img src="/img/icon-ts.png" alt="" width="22" height="22">TypeScript</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Frameworks &amp; tools</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-sass.png" alt="" width="22" height="22">Sass</li>
+              <li><img src="/img/icon-bootstrap.png" alt="" width="22" height="22">Bootstrap</li>
+              <li><img src="/img/icon-jquery.png" alt="" width="22" height="22">jQuery</li>
+              <li><img src="/img/icon-vue.png" alt="" width="22" height="22">Vue</li>
+              <li><img src="/img/icon-wp.png" alt="" width="22" height="22">WordPress</li>
+              <li><img src="/img/icon-elementor.svg" alt="" width="22" height="22">Elementor</li>
+              <li><img src="/img/icon-wpbakery.png" alt="" width="22" height="22">WPBakery</li>
+              <li><img src="/img/icon-divi.png" alt="" width="22" height="22">Divi</li>
+              <li><img src="/img/icon-shopify.svg" alt="" width="22" height="22">Shopify</li>
+              <li><img src="/img/icon-wix.svg" alt="" width="22" height="22">Wix</li>
+              <li><img src="/img/icon-jmeter.svg" alt="" width="22" height="22">Apache JMeter</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Backend &amp; databases</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-php.png" alt="" width="22" height="22">PHP</li>
+              <li><img src="/img/icon-laravel.png" alt="" width="22" height="22">Laravel</li>
+              <li><img src="/img/icon-mysql.png" alt="" width="22" height="22">MySQL</li>
+              <li><img src="/img/icon-postgresql.svg" alt="" width="22" height="22">PostgreSQL</li>
+              <li><img src="/img/icon-mariadb.png" alt="" width="22" height="22">MariaDB</li>
+              <li><img src="/img/icon-apache.png" alt="" width="22" height="22">Apache</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Editors &amp; API</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-visualstudio.png" alt="" width="22" height="22">VS Code</li>
+              <li><img src="/img/icon-notepad.png" alt="" width="22" height="22">Notepad++</li>
+              <li><img src="/img/icon-postman.png" alt="" width="22" height="22">Postman</li>
+              <li><img src="/img/icon-putty.svg" alt="" width="22" height="22">PuTTY</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Project tracking</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-jira.svg" alt="" width="22" height="22">Jira</li>
+              <li><img src="/img/icon-asana.svg" alt="" width="22" height="22">Asana</li>
+              <li><img src="/img/icon-trello.svg" alt="" width="22" height="22">Trello</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Client &amp; CRM platforms</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-hubspot.svg" alt="" width="22" height="22">HubSpot</li>
+              <li><img src="/img/icon-salesforce.svg" alt="" width="22" height="22">Salesforce</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Version control</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-git.svg" alt="" width="22" height="22">Git</li>
+              <li><img src="/img/icon-github.svg" alt="" width="22" height="22">GitHub</li>
+              <li><img src="/img/icon-gitlab.svg" alt="" width="22" height="22">GitLab</li>
+              <li><img src="/img/icon-bitbucket.svg" alt="" width="22" height="22">Bitbucket</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Analytics</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-googletagmanager.svg" alt="" width="22" height="22">Google Tag Manager</li>
+              <li><img src="/img/icon-googleanalytics.svg" alt="" width="22" height="22">Google Analytics</li>
+              <li><img src="/img/icon-googlesearchconsole.svg" alt="" width="22" height="22">Google Search Console</li>
+              <li><img src="/img/icon-ahrefs.png" alt="" width="22" height="22">Ahrefs</li>
+              <li><img src="/img/icon-semrush.svg" alt="" width="22" height="22">Semrush</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Infrastructure</h3>
+            <ul class="tool-chips">
+              <li><img src="/img/icon-aws.svg" alt="" width="22" height="22">AWS Lightsail</li>
+              <li><img src="/img/icon-cloudflare.svg" alt="" width="22" height="22">Cloudflare</li>
+              <li><img src="/img/icon-linux.svg" alt="" width="22" height="22">Linux over SSH</li>
+              <li><img src="/img/icon-docker.svg" alt="" width="22" height="22">Docker</li>
+              <li><img src="/img/icon-wpengine.svg" alt="" width="22" height="22">WP Engine</li>
+              <li><img src="/img/icon-googlecloud.svg" alt="" width="22" height="22">Google Cloud</li>
+              <li><img src="/img/icon-amazonconnect.svg" alt="" width="22" height="22">Amazon Connect (IVR / contact flows)</li>
+              <li><img src="/img/icon-m365.svg" alt="" width="22" height="22">Microsoft 365 admin</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tool-col">
+          <div class="tool-group">
+            <h3>Design &amp; multimedia</h3>
+            <ul class="tool-chips">
+                            <li><img src="/img/icon-figma.png" alt="" width="22" height="22">Figma</li>
+<li><img src="/img/icon-ps.png" alt="" width="22" height="22">Photoshop</li>
+              <li><img src="/img/icon-gimp.svg" alt="" width="22" height="22">GIMP</li>
+              <li><img src="/img/icon-ai.png" alt="" width="22" height="22">Illustrator</li>
+              <li><img src="/img/icon-id.png" alt="" width="22" height="22">InDesign</li>
+              <li><img src="/img/icon-autocad.png" alt="" width="22" height="22">AutoCAD 2D</li>
+              <li><img src="/img/icon-videostudio.png" alt="" width="22" height="22">VideoStudio</li>
+              <li><img src="/img/icon-avidemux.png" alt="" width="22" height="22">AviDemux</li>
+              <li><img src="/img/icon-audacity.png" alt="" width="22" height="22">Audacity</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES ============================ -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Services</p>
+        <h2>What I take on</h2>
+        <p class="lead-muted">
+          Since 2013 I have built and maintained web platforms for agencies and enterprise clients — from hundreds
+          of career sites for CareerBuilder and TalentCare to automation pipelines running in production today.
+          If you don't find what you need below, ask: I may know someone who can help.
+        </p>
+      </div>
+
+      <div class="fde-block reveal">
+        <div class="fde-copy">
+          <p class="kicker">Also available</p>
+          <h3>Forward deployed engineer</h3>
+          <p>
+            Embedded with your team, on your stack, on your timeline — scoping with stakeholders in the morning and
+            shipping the fix in the afternoon. Useful when a build has stalled, when a founder needs a technical
+            counterpart, or when an agency needs an extra pair of hands inside a client's WordPress estate.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="#contact">Discuss an engagement</a>
+      </div>
+
+      <div class="rescue-band reveal">
+        <div class="rescue-copy">
+          <p class="kicker">Rescue work</p>
+          <h3>The part nobody puts on a roadmap.</h3>
+          <p>
+            Some of what I get handed is already running, and already broken. I start by finding out what actually
+            broke before changing anything — then fix that, and leave the site with the hardening and the
+            documentation it should have had the first time.
+          </p>
+          <a class="rescue-link" href="#contact">Talk about a rescue<span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="rescue-list">
+          <li><strong>A build that stopped halfway</strong><span>Someone left, the budget moved, the last template never shipped.</span></li>
+          <li><strong>A site that got hit</strong><span>Restored from a verified backup, the hole closed, then hardened.</span></li>
+          <li><strong>A migration nobody finished</strong><span>Half the content moved, redirects missing, rankings sliding.</span></li>
+          <li><strong>An integration that fails quietly</strong><span>Forms that never arrive, jobs that stop, nothing in the logs.</span></li>
+        </ul>
+      </div>
+
+      <div class="services-grid">
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-1">
+            Frontend development <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-1">
+            <ul>
+              <li>Vue 3 &amp; TypeScript single-page applications</li>
+              <li>Responsive UI from Figma, Photoshop or AI mockups</li>
+              <li>CSS &amp; JavaScript animated widgets</li>
+              <li>Form validation &amp; interactive components</li>
+              <li>Cross-browser support</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-2">
+            Backend development <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-2">
+            <ul>
+              <li>Laravel &amp; PHP applications</li>
+              <li>REST APIs &amp; third-party integrations</li>
+              <li>MySQL schema design &amp; data migrations</li>
+              <li>JWT authentication &amp; permissions</li>
+              <li>Queues &amp; scheduled jobs</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-3">
+            WordPress <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-3">
+            <ul>
+              <li>Custom themes &amp; child themes</li>
+              <li>Wireframes, Photoshop, Figma or AI mockups → live site</li>
+              <li>Career sites: dozens for CareerBuilder (USA, Europe, Asia), 10+ for TalentCare</li>
+              <li>Ongoing upkeep for agencies and their clients' sites</li>
+              <li>Organic SEO and GEO (AI answer engines) improvements</li>
+              <li>Accessibility: audits and fixes to meet WCAG 2.2 AA — the technical standard behind ADA and Section 508 requirements</li>
+              <li>Security on every build: plugins vetted before they go in, login and header hardening, and a Cloudflare WAF in front of the site</li>
+              <li>Hack recovery: restored compromised sites from backups, found and closed the entry point, and put the measures in place that prevented it recurring</li>
+              <li>Plugin setup &amp; custom functionality</li>
+              <li>Content structure &amp; migrations</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-4">
+            Automation &amp; AI <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-4">
+            <ul>
+              <li>Playwright browser automation pipelines</li>
+              <li>Automated bill ingestion in production (SmartBill)</li>
+              <li>LLM document extraction (OCR + OpenAI)</li>
+              <li>AI agent orchestration &amp; workflow tooling</li>
+              <li>Scheduled runs, logging &amp; error handling</li>
+              <li>AI-assisted delivery: OpenCode harness &amp; Hermes agents</li>
+              <li>Bulk WordPress content work driven by Hermes agents — postings updated in batches instead of one screen at a time</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-5">
+            Hosting &amp; Cloud <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-5">
+            <ul>
+              <li>AWS hosting options for WordPress sites</li>
+              <li>Server sizing &amp; requirements planning (PHP, MySQL, SSL, DNS)</li>
+              <li>Deployment, SSL &amp; DNS configuration</li>
+              <li>Environment setup &amp; maintenance</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-6">
+            Technical Consulting <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-6">
+            <ul>
+              <li>10+ years consulting on social programs</li>
+              <li>6K-client wallet managed for CareerBuilder TalentNetwork</li>
+              <li>Requirements analysis &amp; technical planning</li>
+              <li>Code &amp; architecture reviews</li>
+              <li>Stack &amp; vendor selection</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-7">
+            Design &amp; Multimedia <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-7">
+            <ul>
+              <li>Print &amp; web banners, social media posters</li>
+              <li>Print design &amp; technical blueprints</li>
+              <li>Magazine &amp; book composition</li>
+              <li>Video &amp; audio editing for web and social</li>
+              <li>Radio slot production</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-8">
+            Translation <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-8">
+            <ul>
+              <li>English → Spanish</li>
+              <li>Spanish → English</li>
+              <li>German → Spanish</li>
+              <li>German → English</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service reveal">
+          <button type="button" aria-expanded="false" aria-controls="svc-9">
+            SEO, GEO &amp; agentic readiness <span class="sign" aria-hidden="true">+</span>
+          </button>
+          <div class="service-body" id="svc-9">
+            <ul>
+              <li>Audit and fix a site until SEO reports run green: performance, accessibility, best practices, SEO</li>
+              <li>Accessibility remediation alongside the SEO work: headings, link text, contrast, focus order and keyboard traps</li>
+              <li>Agentic readiness: llms.txt, structured data and clean semantics agents can act on</li>
+              <li>Technical SEO on WordPress-powered sites</li>
+              <li>GEO: getting your pages cited by AI answer engines</li>
+              <li>Organic search growth for agencies and their clients</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="browser-strip">
+        <p>Supporting the major browsers</p>
+        <ul>
+          <li><img src="/img/logo-edge.png" alt="" width="20" height="20">Edge</li>
+          <li><img src="/img/logo-chrome.png" alt="" width="20" height="20">Chrome</li>
+          <li><img src="/img/logo-firefox.png" alt="" width="20" height="20">Firefox</li>
+          <li><img src="/img/logo-opera.png" alt="" width="20" height="20">Opera</li>
+          <li><img src="/img/logo-safari.png" alt="" width="20" height="20">Safari</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PROJECTS ============================ -->
+  <section id="projects" class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Projects</p>
+        <h2>Projects I've been enrolled to develop</h2>
+      </div>
+
+      <div id="projects-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="10000" data-bs-pause="hover" data-bs-touch="true">
+        <div class="carousel-inner">
+          <div class="carousel-item active" id="slide-0">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-smartbill.jpg" alt="SmartBill dashboard preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Product · Automation</p>
+                <h3>SmartBill</h3>
+                <p class="project-story">A platform for corporate-housing operators to run utility operations: properties and locations, bills and refunds, and a needs-attention queue that surfaces SLA exceptions and missing documents. I built it, including the automation that signs in to vendor portals, reads each bill and posts it as structured data.</p>
+                <p class="project-story project-story--sub">Built with AI assistance throughout — chat at first, now a model working directly in the codebase: I write the spec and acceptance criteria, it returns the changes, I check them against the spec and deploy to production.</p>
+                <ul class="project-tags"><li>Laravel</li><li>Vue</li><li>Playwright</li><li>Agentic build</li></ul>
+                <a class="project-link" href="https://smartbill.tech" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-1">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-partycity.jpg" alt="Party City Holdings careers site preview" width="855" height="535">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Careers site · Retail · CareerBuilder era</p>
+                <h3>Party City Holdings</h3>
+                <p class="project-story">A custom build from my eight years at CareerBuilder. The site is retired, so this card represents that era rather than a live link. HTML, CSS and JavaScript were all hand-written inside PencilBlue — CareerBuilder's own CMS — with semantic markup and responsive layouts held to best practices: it scored 100 for Accessibility, Best Practices and SEO in Lighthouse.</p>
+                <ul class="project-tags"><li>PencilBlue</li><li>Hand-coded</li><li>Lighthouse 100</li><li>Bootstrap</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-2">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-42north.jpg" alt="42 North Dental careers page preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Careers site · Healthcare</p>
+                <h3>42 North Dental</h3>
+                <p class="project-story">A TalentCare careers site for 42 North Dental built around multi-brand support: the main page is the hub for every franchise, job postings hang off custom per-brand resources, and opening a job lands on that brand's own page and URL. That replaced the original proposal of filtered, parameterised URLs.</p>
+                <ul class="project-tags"><li>TalentCare</li><li>Multi-brand</li><li>Custom build</li></ul>
+                <a class="project-link" href="https://42northdentaljobs.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-3">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-desagico.jpg" alt="DESAGICO website preview" width="1600" height="791">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Corporate site · Professional services</p>
+                <h3>DESAGICO</h3>
+                <p class="project-story">A Spanish-language site for a legal and tax strategy network. I took a Photoshop design and turned it into a custom WordPress theme, then set up Google Search Console and Bing and got them into a strong organic position — with the WhatsApp line as the main call to action.</p>
+                <ul class="project-tags"><li>WordPress</li><li>Custom theme</li><li>SEO · Search Console</li></ul>
+                <a class="project-link" href="https://desagico.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-4">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-vision.jpg" alt="Game Day Vision website preview" width="1418" height="758">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Agency build · Nonprofit</p>
+                <h3>Game Day Vision</h3>
+                <p class="project-story">Built at a WordPress agency, pixel perfect from the Figma design. The team sized everything in vw so the layout held on any device, but every value had to be converted by hand through a browser tool — a step they had done for years. I wrote a small SASS function that did the conversion at build time instead, and it was highlighted as an innovative practice within the team. No frameworks were allowed either, so the page stayed lean and hand-built for load performance.</p>
+                <ul class="project-tags"><li>WordPress</li><li>SASS</li><li>No frameworks</li></ul>
+                <a class="project-link" href="https://gamedayvision.org.uk/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-5">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-americanfinancial.jpg" alt="American Financial &amp; Tax website preview" width="1091" height="682">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Vue app · Case tracking</p>
+                <h3>American Financial &amp; Tax</h3>
+                <p class="project-story">Before the app, every case in their COVID-19 refund program lived in spreadsheets. Nothing else was handed over — no spec, no design — so the app was built from the concept up: a Vue app that follows each case through its steps, with status, owner and dates in one working view.</p>
+                <ul class="project-tags"><li>Vue</li><li>Case tracking</li><li>Internal tool</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-6">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-casaavemaria.jpg" alt="Casa Ave Maria sponsorship database preview" width="1536" height="1024">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Database app · Nonprofit</p>
+                <h3>Casa Ave Maria — Sponsorship Program</h3>
+                <p class="project-story">The sponsorship registry lived on paper — long lists typed on typewriters. I moved it to spreadsheets, then into an Access database that holds every sponsored child and family, pulls the reports the office needs and assigns work to staff. It worked well enough that the regional main office adopted it.</p>
+                <ul class="project-tags"><li>MS Access</li><li>Data migration</li><li>Reporting</li></ul>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-7">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-dreamed.jpg" alt="dreamed MODI website preview" width="1420" height="748">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Design + build · Medical device</p>
+                <h3>dreamed</h3>
+                <p class="project-story">Designed from scratch in Figma and handed to the client for feedback before a line of code, then built as a custom WordPress theme. The piece worth pointing at is the category finder: custom post types organise the articles by category, so the resource hub stays browsable as it grows.</p>
+                <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>Custom post types</li></ul>
+                <a class="project-link" href="https://dreamed.ai" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-8">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-jimnorman.jpg" alt="Jim Norman Law website preview" width="1436" height="762">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Law firm site · Client work via Legal Logistics</p>
+                <h3>Jim Norman Law</h3>
+                <p class="project-story">A probate and estate-planning firm in Austin, Texas. Legal Logistics Consulting manages a group of clients like this one, and for Jim Norman the design was built out fully in Figma, then implemented as a custom WordPress theme with SEO, GEO and agentic-browsing practices applied from the start.</p>
+                <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>SEO · GEO</li></ul>
+                <a class="project-link" href="https://jnormanlaw.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item" id="slide-9">
+            <div class="project-card">
+              <div class="project-frame">
+                <div class="project-shot">
+                  <img src="/img/shot-djmixer.jpg" alt="YouTube DJ Mixer interface" width="1432" height="764">
+                </div>
+              </div>
+              <div class="project-body">
+                <p class="kicker">Fun project · Vibe coded</p>
+                <h3>YouTube DJ Mixer</h3>
+                <p class="project-story">Two decks, one queue and an auto-crossfade over the YouTube API. Built in a few hours with AI assistance — vibe coded inside the OpenCode harness with DeepSeek as the coding model. The point isn't the code, it's the process: scoping and directing the model until the mixer actually behaved.</p>
+                <ul class="project-tags"><li>OpenCode</li><li>DeepSeek</li><li>Vibe coding</li></ul>
+                <a class="project-link" href="https://aumartinez.github.io/youtube-dj/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="carousel-indicators position-static mt-4" aria-label="Project slides">
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="0" aria-current="true" class="carousel-dot active" aria-label="SmartBill"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="1" class="carousel-dot" aria-label="Party City Holdings"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="2" class="carousel-dot" aria-label="42 North Dental"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="3" class="carousel-dot" aria-label="DESAGICO"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="4" class="carousel-dot" aria-label="Game Day Vision"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="5" class="carousel-dot" aria-label="American Financial & Tax"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="6" class="carousel-dot" aria-label="Casa Ave Maria — Sponsorship Program"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="7" class="carousel-dot" aria-label="dreamed"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="8" class="carousel-dot" aria-label="Jim Norman Law"></button>
+          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="9" class="carousel-dot" aria-label="YouTube DJ Mixer"></button>
+        </nav>
+
+        <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#projects-carousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous project</span>
+        </button>
+
+        <button class="carousel-control-next d-none d-md-flex" type="button" data-bs-target="#projects-carousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next project</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ AUTOMATION ============================ -->
+  <section id="automation" class="section section--case">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Automation / Engineering case study</p>
+        <h2>Intelligent bill processing automation</h2>
+        <p class="lead-muted">
+          An end-to-end automation system that turns utility bills from vendor portals and email attachments into
+          structured billing data, reducing manual processing and operational cost.
+        </p>
+      </div>
+
+      <div class="study-metrics">
+        <div class="metric">
+          <strong>$4,000<span>/year</span></strong>
+          <p>Previous OCR service budget</p>
+        </div>
+        <div class="metric">
+          <strong>$7<span>/month</span></strong>
+          <p>Self-hosted OCR infrastructure</p>
+        </div>
+        <div class="metric">
+          <strong>97.9<span>%</span></strong>
+          <p>Estimated OCR cost reduction</p>
+        </div>
+      </div>
+      <p class="metric-note">
+        Cost reduction compares the previous annual OCR budget with the annualised infrastructure cost. It does not
+        represent the total cost of operating the automation system.
+      </p>
+
+      <h3 class="block-title">How a bill moves through the system</h3>
+      <ol class="pipeline">
+        <li class="stage">
+          <p class="stage-num">Stage 1</p>
+          <h4>Collection</h4>
+          <ul>
+            <li>Vendor portals</li>
+            <li>Playwright browser automation</li>
+            <li>Email attachments</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 2</p>
+          <h4>Document processing</h4>
+          <ul>
+            <li>PDF extraction</li>
+            <li>Password resolution and decryption</li>
+            <li>Tesseract OCR when required</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 3</p>
+          <h4>AI extraction</h4>
+          <ul>
+            <li>LLM-based data extraction</li>
+            <li>Fixed JSON schema</li>
+            <li>Structured billing information</li>
+          </ul>
+        </li>
+        <li class="stage">
+          <p class="stage-num">Stage 4</p>
+          <h4>Integration</h4>
+          <ul>
+            <li>Billing API</li>
+            <li>Automated bill ingestion</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="pipeline-monitor">
+        <strong class="monitor-label">Applies across every stage</strong>
+        <strong>Execution monitoring</strong> · Stage tracking · Failure recovery
+      </p>
+
+      <div class="case-pair">
+        <div class="case-block">
+          <p class="kicker">The challenge</p>
+          <h3>Manual processing doesn't scale.</h3>
+          <p>
+            Utility bills arrived through email and multiple vendor portals. Staff downloaded the documents,
+            extracted the billing information and entered it into the billing platform by hand.
+          </p>
+          <p>
+            As the client base grew, that process took longer and left more room for data-entry errors.
+          </p>
+        </div>
+
+        <div class="case-block">
+          <p class="kicker">The solution</p>
+          <h3>Automated document intelligence.</h3>
+          <p>
+            One pipeline combines browser automation, email ingestion, PDF processing, self-hosted OCR and AI-powered
+            extraction. Structured billing information is submitted to the company's billing API automatically, with
+            execution monitoring and stage-level tracking behind it.
+          </p>
+        </div>
+      </div>
+
+      <div class="study-method">
+        <p class="kicker">How it was built</p>
+        <h3 class="block-title">Spec first, then review what comes back.</h3>
+        <p>
+          Every stage was specified before it was written: what the output must contain, what it must never guess,
+          and what should happen when a step fails. A model only answers the question it was actually asked, so most
+          of the work is writing that question down precisely enough to be answered.
+        </p>
+        <p>
+          The build runs as a review loop — spec and acceptance criteria, generate, check the result against them,
+          then deploy. Reviewed output is what reaches a customer's bill. Nothing is submitted on trust.
+        </p>
+      </div>
+
+      <div class="study-outcomes">
+        <h3 class="block-title">Business outcomes</h3>
+        <ul class="outcome-list">
+          <li>Manual document downloads and data entry removed from the process.</li>
+          <li>OCR infrastructure cost down from a service contract to a single small server.</li>
+          <li>No per-page OCR fees.</li>
+          <li>Failures surface at the stage that broke instead of at the end of the month.</li>
+          <li>Retries and fixes are targeted rather than blind.</li>
+          <li>A reusable shape for any workflow where documents arrive by email or through a portal.</li>
+        </ul>
+      </div>
+
+      <div class="study-stack">
+        <h3 class="block-title">Technology stack</h3>
+        <ul class="project-tags">
+          <li>Playwright</li>
+          <li>Tesseract OCR</li>
+          <li>LLM extraction</li>
+          <li>Laravel</li>
+          <li>MySQL</li>
+          <li>AWS Lightsail</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CLIENTS ============================ -->
+  <section class="clients" id="clients">
+    <div class="container">
+      <h2 class="label">Clients and organizations I've partnered in my career</h2>
+      <ul>
+        <li><img src="/img/logo-acam.png" width="200" height="200" alt="Casa Ave Maria"></li>
+        <li class="wide"><img src="/img/logo-caritas.png" width="1027" height="200" alt="Caritas Suiza"></li>
+        <li><img src="/img/logo-rotary.png" width="200" height="200" alt="Rotary Club of Ventura"></li>
+        <li class="wide tune-children"><img src="/img/logo-childrenbelieve.png" width="395" height="200" alt="Children Believe of Canada"></li>
+        <li class="tune-freres"><img src="/img/logo-freres.png" width="200" height="200" alt="Freres des Hommes - Luxembourg"></li>
+        <li class="wide tune-accedo"><img src="/img/logo-accedo.png" width="443" height="200" alt="Accedo Technologies"></li>
+        <li><img src="/img/logo-fulltimeforce.svg" width="110" height="80" alt="Fulltime Force"></li>
+        <li><img src="/img/logo-blp.png" width="200" height="200" alt="BLP"></li>
+        <li><img src="/img/logo-cfca.png" width="200" height="200" alt="Christian Foundation for Children and Aging"></li>
+        <li class="wide"><img src="/img/logo-careerbuilder.png" width="800" height="100" alt="CareerBuilder"></li>
+        <li class="tall"><img src="/img/llc-logo.png" width="260" height="136" alt="Legal Logistics Consulting"></li>
+        <li class="wide"><img src="/img/logo-talentcare.png" width="735" height="127" alt="TalentCare"></li>
+        <li class="wide"><img src="/img/logo-smartbill.png" width="217" height="82" alt="SmartBill"></li>
+        <li><img src="/img/logo-dreamed.svg" width="226" height="100" alt="Dreamed"></li>
+        <li class="wide"><img src="/img/logo-desagico.png" width="521" height="124" alt="DESAGICO"></li>
+        <li class="wide"><img src="/img/logo-aimservices.png" width="333" height="78" alt="AIM Services"></li>
+        <li class="wide"><img src="/img/logo-utilityjunction.png" width="400" height="106" alt="Utility Junction"></li>
+              <li class="tall tune-austin"><img src="/img/logo-austinpremier.png" width="852" height="342" alt="Austin Premier Cleaning Co."></li>
+        <li class="wide tune-amsu"><img src="/img/logo-amsuwelds.svg" width="358" height="66" alt="American Supply"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="section-head">
+            <p class="kicker">Contact</p>
+            <h2>Saw something I could help you with?</h2>
+            <p class="lead-muted">Tell me a bit about your project and I will get back to you.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Drop me a line</h3>
+            <p>The form takes a minute: your email, how I can help you with your project, and how to reach you.</p>
+            <a class="btn btn-primary mt-2" href="https://forms.office.com/r/55cFsx9QXt"
+               target="_blank" rel="noopener noreferrer">Open the contact form</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <h3>Awesome web awaits to be built</h3>
+    <p>
+      You made it to the bottom of the page. Hopefully something caught your eye and I'll be glad to partner with
+      you and help you with your project.
+    </p>
+
+    <h4>Go social</h4>
+    <ul>
+      <li>
+        <a href="https://www.linkedin.com/in/aumartinez/" target="_blank" rel="noopener">
+          <i class="fa fa-linkedin" aria-hidden="true"></i> linkedin.com/in/aumartinez
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/aumartinez" target="_blank" rel="noopener">
+          <i class="fa fa-github-alt" aria-hidden="true"></i> github.com/aumartinez
+        </a>
+      </li>
+      <li>
+        <a href="https://es.stackoverflow.com/users/aumartinez" target="_blank" rel="noopener">
+          <i class="fa fa-stack-overflow" aria-hidden="true"></i> es.stackoverflow.com/aumartinez
+        </a>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+<script src="/js/bootstrap-5.3.3.bundle.min.js"></script>
+<script src="/js/site-v97.js"></script>
+</body>
+</html>
