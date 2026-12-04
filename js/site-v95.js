@@ -96,7 +96,8 @@
     var links = Array.prototype.slice.call(document.querySelectorAll("#navmenu .nav-link"));
     var pairs = links.map(function (a) {
       var href = a.getAttribute("href") || "";
-      return { link: a, section: href.charAt(0) === "#" ? document.querySelector(href) : null };
+      var hash = href.indexOf("#") > -1 ? "#" + href.split("#")[1] : "";
+      return { link: a, section: hash ? document.querySelector(hash) : null };
     }).filter(function (p) { return p.section; });
 
     if (!pairs.length) return;
