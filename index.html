@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v85">
+<html lang="en" data-bs-theme="light" data-build="v88">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -47,7 +47,7 @@
 
   <link rel="stylesheet" href="css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="css/font-awesome.css">
-  <link rel="stylesheet" href="css/site-v85.css">
+  <link rel="stylesheet" href="css/site-v88.css">
 
   <script type="application/ld+json">
   {
@@ -179,7 +179,7 @@
 <a class="visually-hidden-focusable" href="#main">Skip to content</a>
 
 <header class="site-header fixed-top">
-  <nav class="navbar navbar-expand-lg py-2" aria-label="Main">
+  <nav class="navbar navbar-expand-lg py-2" aria-label="Primary">
     <div class="container">
       <a class="navbar-brand" href="#home">
         <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
@@ -247,7 +247,7 @@
           </p>
           <div class="d-flex flex-wrap gap-2 mt-4">
             <a class="btn btn-primary" href="#contact">Start a project</a>
-            <a class="btn btn-outline-ink" href="#services">See services</a>
+            <a class="btn btn-outline-ink" href="#services" aria-label="See services I take on">See services</a>
           </div>
 
         </div>
@@ -300,6 +300,10 @@
               Most of my work is for agencies that need someone to look after their clients' WordPress sites:
               new pages and templates, plugin work, migrations, and the technical SEO that keeps those sites
               findable — including GEO, the AI answer engines.
+
+            <p>
+              The agency I work with most is Legal Logistics Consulting, a legal-marketing firm: I design and build
+              the sites for their law-firm clients, and Jim Norman Law on this page is one of them.
             </p>
           </div>
 
@@ -307,7 +311,7 @@
             <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
               <div class="flip-inner">
                 <div class="flip-face flip-front">
-                  <span class="flip-ico" aria-hidden="true"><i class="fa fa-user-circle"></i></span>
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-user-circle"></i></span>
                   <h3>Training &amp; experience</h3>
                   <span class="flip-hint">Tap to read</span>
                 </div>
@@ -321,7 +325,7 @@
             <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
               <div class="flip-inner">
                 <div class="flip-face flip-front">
-                  <span class="flip-ico" aria-hidden="true"><i class="fa fa-wrench"></i></span>
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-wrench"></i></span>
                   <h3>Skills</h3>
                   <span class="flip-hint">Tap to read</span>
                 </div>
@@ -336,7 +340,7 @@
             <div class="flip reveal" role="button" tabindex="0" aria-pressed="false">
               <div class="flip-inner">
                 <div class="flip-face flip-front">
-                  <span class="flip-ico" aria-hidden="true"><i class="fa fa-coffee"></i></span>
+                  <span class="flip-ico"><i aria-hidden="true" class="fa fa-coffee"></i></span>
                   <h3>Hobbies</h3>
                   <span class="flip-hint">Tap to read</span>
                 </div>
@@ -656,6 +660,7 @@
               <li>Career sites: dozens for CareerBuilder (USA, Europe, Asia), 10+ for TalentCare</li>
               <li>Ongoing upkeep for agencies and their clients' sites</li>
               <li>Organic SEO and GEO (AI answer engines) improvements</li>
+              <li>Accessibility: audits and fixes to meet WCAG 2.2 AA — the technical standard behind ADA and Section 508 requirements</li>
               <li>Security on every build: plugins vetted before they go in, login and header hardening, and a Cloudflare WAF in front of the site</li>
               <li>Hack recovery: restored compromised sites from backups, found and closed the entry point, and put the measures in place that prevented it recurring</li>
               <li>Plugin setup &amp; custom functionality</li>
@@ -746,6 +751,7 @@
           <div class="service-body" id="svc-9">
             <ul>
               <li>Audit and fix a site until SEO reports run green: performance, accessibility, best practices, SEO</li>
+              <li>Accessibility remediation alongside the SEO work: headings, link text, contrast, focus order and keyboard traps</li>
               <li>Agentic readiness: llms.txt, structured data and clean semantics agents can act on</li>
               <li>Technical SEO on WordPress-powered sites</li>
               <li>GEO: getting your pages cited by AI answer engines</li>
@@ -779,7 +785,7 @@
       <div id="projects-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="10000" data-bs-pause="hover" data-bs-touch="true">
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-smartbill.jpg" alt="SmartBill dashboard preview" width="1600" height="791">
@@ -793,10 +799,10 @@
                 <ul class="project-tags"><li>Laravel</li><li>Vue</li><li>Playwright</li><li>Agentic build</li></ul>
                 <a class="project-link" href="https://smartbill.tech" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-partycity.jpg" alt="Party City Holdings careers site preview" width="855" height="535">
@@ -808,10 +814,10 @@
                 <p class="project-story">A custom build from my eight years at CareerBuilder. The site is retired, so this card represents that era rather than a live link. HTML, CSS and JavaScript were all hand-written inside PencilBlue — CareerBuilder's own CMS — with semantic markup and responsive layouts held to best practices: it scored 100 for Accessibility, Best Practices and SEO in Lighthouse.</p>
                 <ul class="project-tags"><li>PencilBlue</li><li>Hand-coded</li><li>Lighthouse 100</li><li>Bootstrap</li></ul>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-42north.jpg" alt="42 North Dental careers page preview" width="1600" height="791">
@@ -824,10 +830,10 @@
                 <ul class="project-tags"><li>TalentCare</li><li>Multi-brand</li><li>Custom build</li></ul>
                 <a class="project-link" href="https://42northdentaljobs.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-desagico.jpg" alt="DESAGICO website preview" width="1600" height="791">
@@ -840,10 +846,10 @@
                 <ul class="project-tags"><li>WordPress</li><li>Custom theme</li><li>SEO · Search Console</li></ul>
                 <a class="project-link" href="https://desagico.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-vision.jpg" alt="Game Day Vision website preview" width="1418" height="758">
@@ -856,10 +862,10 @@
                 <ul class="project-tags"><li>WordPress</li><li>SASS</li><li>No frameworks</li></ul>
                 <a class="project-link" href="https://gamedayvision.org.uk/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-americanfinancial.jpg" alt="American Financial &amp; Tax website preview" width="1091" height="682">
@@ -871,10 +877,10 @@
                 <p class="project-story">Before the app, every case in their COVID-19 refund program lived in spreadsheets. Nothing else was handed over — no spec, no design — so the app was built from the concept up: a Vue app that follows each case through its steps, with status, owner and dates in one working view.</p>
                 <ul class="project-tags"><li>Vue</li><li>Case tracking</li><li>Internal tool</li></ul>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-casaavemaria.jpg" alt="Casa Ave Maria sponsorship database preview" width="1536" height="1024">
@@ -886,10 +892,10 @@
                 <p class="project-story">The sponsorship registry lived on paper — long lists typed on typewriters. I moved it to spreadsheets, then into an Access database that holds every sponsored child and family, pulls the reports the office needs and assigns work to staff. It worked well enough that the regional main office adopted it.</p>
                 <ul class="project-tags"><li>MS Access</li><li>Data migration</li><li>Reporting</li></ul>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-dreamed.jpg" alt="dreamed MODI website preview" width="1420" height="748">
@@ -902,10 +908,10 @@
                 <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>Custom post types</li></ul>
                 <a class="project-link" href="https://dreamed.ai" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-jimnorman.jpg" alt="Jim Norman Law website preview" width="1436" height="762">
@@ -918,10 +924,10 @@
                 <ul class="project-tags"><li>Figma</li><li>WordPress</li><li>SEO · GEO</li></ul>
                 <a class="project-link" href="https://jnormanlaw.com" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
           <div class="carousel-item">
-            <article class="project-card">
+            <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
                   <img src="img/shot-djmixer.jpg" alt="YouTube DJ Mixer interface" width="1432" height="764">
@@ -934,11 +940,11 @@
                 <ul class="project-tags"><li>OpenCode</li><li>DeepSeek</li><li>Vibe coding</li></ul>
                 <a class="project-link" href="https://aumartinez.github.io/youtube-dj/" target="_blank" rel="noopener">Visit the live site <span aria-hidden="true">↗</span></a>
               </div>
-            </article>
+            </div>
           </div>
         </div>
 
-        <div class="carousel-indicators position-static mt-4">
+        <div class="carousel-indicators position-static mt-4" role="group" aria-label="Project slides">
           <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="SmartBill"></button>
           <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="1" aria-label="Party City Holdings"></button>
           <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="2" aria-label="42 North Dental"></button>
@@ -1034,12 +1040,12 @@
         </li>
       </ol>
       <p class="pipeline-monitor">
-        <span class="monitor-label">Applies across every stage</span>
+        <strong class="monitor-label">Applies across every stage</strong>
         <strong>Execution monitoring</strong> · Stage tracking · Failure recovery
       </p>
 
       <div class="case-pair">
-        <article class="case-block">
+        <div class="case-block">
           <p class="kicker">The challenge</p>
           <h3>Manual processing doesn't scale.</h3>
           <p>
@@ -1049,9 +1055,9 @@
           <p>
             As the client base grew, that process took longer and left more room for data-entry errors.
           </p>
-        </article>
+        </div>
 
-        <article class="case-block">
+        <div class="case-block">
           <p class="kicker">The solution</p>
           <h3>Automated document intelligence.</h3>
           <p>
@@ -1059,7 +1065,7 @@
             extraction. Structured billing information is submitted to the company's billing API automatically, with
             execution monitoring and stage-level tracking behind it.
           </p>
-        </article>
+        </div>
       </div>
 
       <div class="study-method">
@@ -1184,6 +1190,6 @@
 </footer>
 
 <script src="js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="js/site-v85.js"></script>
+<script src="js/site-v88.js"></script>
 </body>
 </html>
