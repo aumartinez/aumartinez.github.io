@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bs-theme="light" data-build="v88">
+<html lang="en" data-bs-theme="light" data-build="v89">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -47,7 +47,7 @@
 
   <link rel="stylesheet" href="/css/bootstrap-5.3.3.min.css">
   <link rel="stylesheet" href="/css/font-awesome.css">
-  <link rel="stylesheet" href="/css/site-v88.css">
+  <link rel="stylesheet" href="/css/site-v89.css">
 
   <script type="application/ld+json">
   {
@@ -784,7 +784,7 @@
 
       <div id="projects-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="10000" data-bs-pause="hover" data-bs-touch="true">
         <div class="carousel-inner">
-          <div class="carousel-item active">
+          <div class="carousel-item active" id="slide-0">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -801,7 +801,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-1">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -816,7 +816,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-2">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -832,7 +832,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-3">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -848,7 +848,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-4">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -864,7 +864,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-5">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -879,7 +879,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-6">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -894,7 +894,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-7">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -910,7 +910,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-8">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -926,7 +926,7 @@
               </div>
             </div>
           </div>
-          <div class="carousel-item">
+          <div class="carousel-item" id="slide-9">
             <div class="project-card">
               <div class="project-frame">
                 <div class="project-shot">
@@ -944,17 +944,17 @@
           </div>
         </div>
 
-        <div class="carousel-indicators position-static mt-4" role="group" aria-label="Project slides">
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="SmartBill"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="1" aria-label="Party City Holdings"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="2" aria-label="42 North Dental"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="3" aria-label="DESAGICO"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="4" aria-label="Game Day Vision"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="5" aria-label="American Financial & Tax"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="6" aria-label="Casa Ave Maria — Sponsorship Program"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="7" aria-label="dreamed"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="8" aria-label="Jim Norman Law"></button>
-          <button type="button" data-bs-target="#projects-carousel" data-bs-slide-to="9" aria-label="YouTube DJ Mixer"></button>
+        <div class="carousel-indicators position-static mt-4" role="tablist" aria-label="Project slides">
+          <button type="button" role="tab" id="tab-0" data-bs-target="#projects-carousel" data-bs-slide-to="0" aria-current="true" class="carousel-dot active" aria-selected="true" aria-controls="slide-0" tabindex="0" aria-label="SmartBill"></button>
+          <button type="button" role="tab" id="tab-1" data-bs-target="#projects-carousel" data-bs-slide-to="1" class="carousel-dot" aria-selected="false" aria-controls="slide-1" tabindex="-1" aria-label="Party City Holdings"></button>
+          <button type="button" role="tab" id="tab-2" data-bs-target="#projects-carousel" data-bs-slide-to="2" class="carousel-dot" aria-selected="false" aria-controls="slide-2" tabindex="-1" aria-label="42 North Dental"></button>
+          <button type="button" role="tab" id="tab-3" data-bs-target="#projects-carousel" data-bs-slide-to="3" class="carousel-dot" aria-selected="false" aria-controls="slide-3" tabindex="-1" aria-label="DESAGICO"></button>
+          <button type="button" role="tab" id="tab-4" data-bs-target="#projects-carousel" data-bs-slide-to="4" class="carousel-dot" aria-selected="false" aria-controls="slide-4" tabindex="-1" aria-label="Game Day Vision"></button>
+          <button type="button" role="tab" id="tab-5" data-bs-target="#projects-carousel" data-bs-slide-to="5" class="carousel-dot" aria-selected="false" aria-controls="slide-5" tabindex="-1" aria-label="American Financial & Tax"></button>
+          <button type="button" role="tab" id="tab-6" data-bs-target="#projects-carousel" data-bs-slide-to="6" class="carousel-dot" aria-selected="false" aria-controls="slide-6" tabindex="-1" aria-label="Casa Ave Maria — Sponsorship Program"></button>
+          <button type="button" role="tab" id="tab-7" data-bs-target="#projects-carousel" data-bs-slide-to="7" class="carousel-dot" aria-selected="false" aria-controls="slide-7" tabindex="-1" aria-label="dreamed"></button>
+          <button type="button" role="tab" id="tab-8" data-bs-target="#projects-carousel" data-bs-slide-to="8" class="carousel-dot" aria-selected="false" aria-controls="slide-8" tabindex="-1" aria-label="Jim Norman Law"></button>
+          <button type="button" role="tab" id="tab-9" data-bs-target="#projects-carousel" data-bs-slide-to="9" class="carousel-dot" aria-selected="false" aria-controls="slide-9" tabindex="-1" aria-label="YouTube DJ Mixer"></button>
         </div>
 
         <button class="carousel-control-prev d-none d-md-flex" type="button" data-bs-target="#projects-carousel" data-bs-slide="prev">
@@ -1190,6 +1190,6 @@
 </footer>
 
 <script src="/js/bootstrap-5.3.3.bundle.min.js"></script>
-<script src="/js/site-v88.js"></script>
+<script src="/js/site-v89.js"></script>
 </body>
 </html>
